@@ -1,5 +1,5 @@
 Introduction
-  * Overview
+  * [Overview](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki)
   * Design constraints
   * Privacy
 
