@@ -7,7 +7,7 @@ Data Model
   * Overview
   * Definition: Course
   * Definition: Instructor
-  * Measure: XX
+  * [Measure: Graduate](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Measure.Graduate)
 
 Analyses
   * Overview
