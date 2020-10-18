@@ -1,6 +1,5 @@
-Welcome to the uh-dept-dashboard.github.io wiki!
 
-The goal of this wiki is to support the design of University of Hawaii academic department metrics that can be (as much as possible) automatically collected and then displayed in an online dashboard. There are several top-level goals for the dashboard:
+The goal of the UH Department Dashboard is to design a way to understand the current state, as well as trends, in teaching, research, and service for UH academic departments. This project is motivated by the following observations:
 
 * Probation, tenure and promotion, five year reviews, and external reviews all require tedious, manual collection and analysis of data about teaching, research, and service.  Much of this data can now be automatically gathered and manipulated into summaries and reports. This will reduce the overhead associated with these tasks for faculty and administrators.  For example, the dashboard can provide useful summaries of course evaluation data for various faculty reports.
 
