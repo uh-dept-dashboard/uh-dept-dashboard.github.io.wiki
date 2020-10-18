@@ -1,6 +1,6 @@
 Introduction
   * [Overview](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki)
-  * Design constraints
+  * [Design constraints](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Design-Constraints)
   * Privacy
 
 Data Model
