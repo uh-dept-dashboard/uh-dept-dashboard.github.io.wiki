@@ -9,6 +9,6 @@ Data Model
   * Definition: Instructor
   * [Measure: Graduate](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Measure.Graduate)
 
-Analyses
+Widgets
   * Overview
-  * Analysis: YY
+  * Widget: YY
