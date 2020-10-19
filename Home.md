@@ -1,5 +1,5 @@
 
-The goal of the UH Department Dashboard is to provide a way for faculty to better understand the current state and trends over time in teaching, research, and service for their department. In essence, this project will develop a set of tools that a UH department can use to create their own custom static web site with analyses and visualizations that can be easily updated once a semester by retrieving data from STAR, Banner, MyGrants, CES, UHF, and other online sites. When automated collection is not possible for important forms of data, then manual collection will be supported.
+The goal of the UH Department Dashboard project is to provide a way for faculty to better understand the current state and trends over time in teaching, research, and service for their department. In essence, this project will develop a set of tools that a UH department can use to create their own custom static web site with analyses and visualizations that can be easily updated once a semester by retrieving data from STAR, Banner, MyGrants, CES, UHF, and other online sites. When automated collection is not possible for important forms of data, then manual collection will be supported.
 
 The UH Department Dashboard project is motivated by the following observations:
 
