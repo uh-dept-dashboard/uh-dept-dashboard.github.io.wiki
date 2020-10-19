@@ -1,7 +1,7 @@
 Introduction
   * [Overview](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki)
   * [Design constraints](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Design-Constraints)
-  * Privacy
+  * [Privacy](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Privacy)
 
 Data Model
   * Overview
