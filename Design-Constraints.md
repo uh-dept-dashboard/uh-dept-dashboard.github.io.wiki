@@ -1,3 +1,5 @@
+## Design Goals
+
 We want UH Department Dashboards to satisfy the following three top-level design goals:
 
 *1. Departments can implement a dashboard with zero monetary cost and zero sysadmin overhead.* Dashboards should incur no hosting costs and no ongoing system adminstration overhead (i.e. database management, operating system upgrades, etc.) We propose to accomplish this by implementing the dashboard as a "static site" hosted by GitHub.  This implies: (1) the dashboard can be hosted without cost to UH; (2) there is no back-end application server or database to maintain; and (3) security issues are minimized.
@@ -5,6 +7,8 @@ We want UH Department Dashboards to satisfy the following three top-level design
 *2. Departments can customize dashboard contents to support their individual needs.*  Different departments will have different needs regarding the collection, analysis, and display of teaching, research, and service data.  This project will provide a set of tools that departments can configure for their own needs. 
 
 *3. Departments can extend the dashboard's capabilities.* The dashboard will be modular.  This is intended to make it as easy as possible for departments to implement new tool chains for collection, analysis, and display of data most suited to their goals.
+
+## Instantiating a new dashboard
 
 How do we intend to achieve these design goals? Our current idea is to implement the dashboard as a GitHub repo that can be cloned by the "Dashboard Administrator" for a department. To stand up a new dashboard, the Dashboard Administrator can:
 
@@ -19,6 +23,8 @@ How do we intend to achieve these design goals? Our current idea is to implement
   5. Configure "public" and "unlisted" pages. Each dashboard has a public landing page with widgets that the department chooses to make available to anyone with the top-level URL to the dashboard.  In addition to the public landing page, the dashboard contains a set of "unlisted" pages. The pages are not password-protected, but they are "hidden" by including a long difficult-to-guess string of characters in the URL.  This is the same way Google, YouTube, and other sites provide "unlisted" pages. Note that you cannot guarantee that "unlisted" pages will not be publicly revealed if the URL gets circulated, much the same way that you cannot guarantee that a password-protected page will not be revealed if the username and password is not circulated. This is one reason why the dashboard cannot contain any PII about students. Unlisted pages can be useful to restrict access to pages that show, for example, aggregate metrics about course evaluation data and their trends over time in the department. This is data that is useful to faculty members within the department.
 
   5. Commit the dashboard to GitHub. It will now be available at a URL such as http://ics-dept-dashboard.github.io. This page displays the "public" widgets.  To access the "unlisted" pages, the user will need to know a URL that is not easily guessable, such as http://ics-dept-dashboard.github.io/thUH6Err896mMm2eq5/.
+
+## Extending a dashboard with new functionality
 
 In order to extend the dashboard, the Dashboard Administrator can:
 
