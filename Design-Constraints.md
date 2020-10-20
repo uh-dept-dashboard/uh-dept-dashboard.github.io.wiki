@@ -6,7 +6,7 @@ We want UH Department Dashboards to satisfy the following three top-level design
 
 *2. Departments can customize dashboard contents to support their individual needs.*  Different departments will have different needs regarding the collection, analysis, and display of teaching, research, and service data.  This project will provide a set of tools that departments can configure for their own needs. 
 
-*3. Departments can extend the dashboard's capabilities.* The dashboard will have a modular, "tool chain" design.  This is intended to make it as easy as possible for departments to implement new tool chains to collect, analyze, and display the data most suited to their goals. Tool chains developed for one department can be shared with other departments without requiring them to share their data.
+*3. Departments can extend their dashboard's capabilities.* The dashboard will have a modular, "tool chain" design.  This is intended to make it as easy as possible for departments to implement new tool chains to collect, analyze, and display the data most suited to their goals. Tool chains developed for one department can be shared with other departments without requiring them to share their data.
 
 ## Instantiating a new dashboard
 
