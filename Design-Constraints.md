@@ -2,7 +2,7 @@
 
 We want UH Department Dashboards to satisfy the following three top-level design goals:
 
-*1. Departments can implement a dashboard with zero monetary cost and zero sysadmin overhead.* Dashboards should incur no hosting costs and no ongoing system adminstration overhead (i.e. database management, operating system upgrades, etc.) We propose to accomplish this by implementing the dashboard as a "static site" hosted by GitHub.  This implies: (1) the dashboard can be hosted without cost to UH; (2) there is no back-end application server or database to maintain; and (3) security issues are minimized.
+*1. Departments can implement a dashboard with zero monetary cost and zero sysadmin overhead.* Dashboards should incur no hosting costs and no ongoing system adminstration overhead (i.e. database management, operating system upgrades, etc.) We propose to accomplish this by implementing the dashboard as a "static site" hosted by GitHub.  This implies: (1) the dashboard can be hosted without cost to UH; (2) there is no back-end application server or database to maintain; and (3) security issues are minimized. Implementing the dashboard as a static site will limit its functionality in certain ways. For example, updating the dashboard cannot be done by logging in to a system and filling out forms; instead, updates will happen by running scripts.
 
 *2. Departments can customize dashboard contents to support their individual needs.*  Different departments will have different needs regarding the collection, analysis, and display of teaching, research, and service data.  This project will provide a set of tools that departments can configure for their own needs. 
 
