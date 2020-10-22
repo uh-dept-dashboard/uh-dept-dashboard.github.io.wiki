@@ -6,6 +6,7 @@ Introduction
 Data Model
   * [Overview](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Overview-(Data-Model))
   * [Definition: Course](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Definition:-Course)
+  * [Definition: Semester](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Definition:-Semester)
   * Definition: Instructor
   * [Measure: Graduate](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Measure:-Graduate)
 
