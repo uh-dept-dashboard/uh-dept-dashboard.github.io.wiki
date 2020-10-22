@@ -6,14 +6,15 @@ Widgets will also provide a way for the user to download their data as a CSV fil
 
 ## Sample Widgets
 
-Degree Program Metrics
+State of the Department:
 
   * Throughput (Undergrad, grad)
   * Graduation Rate (Undergrad, grad)
+  * Reputation (ranking)
 
 Teaching
 
-  * CourseEvalResponse (by question)
+  * CourseEvalResponse (for each "common question" appearing on all course evals for the department's courses)
 
 Research
 
