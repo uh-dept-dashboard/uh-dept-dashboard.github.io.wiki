@@ -32,6 +32,8 @@ This widget will provide a visualization of the department's ranking from a vari
 
 Some disciplines may have their own ranking site. For example, in computer science, [csrankings.org](http://csrankings.org/) provides more fine-grained rankings: you can see rankings for different subdisciplines (AI, Databases, Theory, etc.)
 
+In many cases, the absolute value of a ranking is difficult to assess without reference to the rankings of peer departments. Therefore, when the department dashboard is configured with a set of peer institution departments, this widget can show how this department's ranking compares to its peers.
+
 Ranking can be shown as a snapshot for a given AY, as well as a trend over time.
 
 **Time to Degree.**
