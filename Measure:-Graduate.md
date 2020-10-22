@@ -1,15 +1,25 @@
-The Graduate measurement provides demographic data about a specific graduate from the department. This can include:
+## Motivation
 
-* The semester and year that they graduated
-* Their gender
-* Their ethnicity 
-* Their post-graduation first job
-* Their post-graduation first job salary range
-* Their post-graduation first job location
+Each Graduate measurement provides data about a specific graduate from the department. This will not include any PII.
 
-This data can be used to generate a variety of widgets in the dashboard, including:
+## Structure
 
-* Snapshots of the demographic composition for a given semester or academic year.
-* Demographic trends over a period of academic years or semesters.
+| Field Name | Type | Example |
+| ---------- | ---- | ------- |
+| Semester   | Semester ID | "Fall 2017" |
+| AY         | Integer | 2017 |
+| Gender     | String | "Male", "Female", "N/A" |
+| Ethnicity  | List[String] | ["Caucasian", "Native Hawaiian"] |
+| FirstJobTitle   | String | "Software Engineer" |
+| FirstJobLocation | String | "Hawaii", "California" |
+| FirstJobSalaryRange | String | "<40", "40-60", "60-80", "80-100", "100-120" "120-140", "140+" |
 
-It can be combined with other measurements to generate analyses for throughput and retention. 
+## Notes
+  
+  * All but Semester and AY could be missing.
+
+## Example widgets
+
+  * Snapshots of the demographic composition for a given semester or academic year.
+  * Demographic trends over a period of academic years or semesters.
+  * In combination with other measures of classroom enrollment, widgets for throughput and retention. 
