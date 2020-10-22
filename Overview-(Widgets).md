@@ -12,11 +12,23 @@ The Dashboard will also provide a way for a user to download Widget Data as one 
 
 The following widgets provide a sense for the "state" of the Department that cannot be broken down to individual faculty member data. 
 
-**Throughput**.   (Undergrad, grad)
+**Retention.**   The Retention widget visualizes the number of unique students (not the number of seats) in the 100, 200, 300, and 400 level courses, plus the number of students who graduated.  Retention is useful for understanding when the degree program loses students.  
 
-**Graduation Rate.** (Undergrad, grad)
+The widget provides filtering to visualize retention for women and for underrepresented groups. 
+
+Retention can be visualized as a snapshot for a single semester or AY, or as a trend over time. 
+
+**Graduates.**  The Graduates widget visualizes the total number of graduates.
+
+The widget provides filtering to break down graduates by degree (B.A., B.S., M.S., PH.D).
+
+Graduates can be visualized as a snapshot for a single semester or AY, or as a trend over time. 
 
 **Reputation.** (ranking)
+
+**Time to Degree.**
+
+**Graduate Student Support.**
 
 Teaching
 
