@@ -30,6 +30,8 @@ Graduates can be visualized as a snapshot for a single semester or AY, or as a t
 
 This widget will provide a visualization of the department's ranking from a variety of sources. Forbes has an article from September 2020: [Comparing The Major College Ranking Systems: How Methodology Matters](https://www.forbes.com/sites/michaeltnietzel/2020/09/20/comparing-the-college-ranking-systemshere-are-the-major-differences/#315d8f565c12), which is useful for the design of this widget.
 
+Some disciplines may have their own ranking site. For example, in computer science, [csrankings.org](http://csrankings.org/) provides more fine-grained rankings: you can see rankings for different subdisciplines (AI, Databases, Theory, etc.)
+
 Ranking can be shown as a snapshot for a given AY, as well as a trend over time.
 
 **Time to Degree.**
