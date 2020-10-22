@@ -16,28 +16,22 @@ The following widgets provide a sense for the "state" of the Department that can
   * [Graduation Rate](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Widget:-Graduation-Rate)
   * [Ranking](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Widget:-Ranking)
   * [Time to Degree](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Widget:-Time-To-Degree)
-
-**Graduate Student Support.** The health of a graduate degree program, and its ability to attract new students, depends upon the ability to offer financial support in the form of teaching assistantships and graduate assistantships. Ideally, 100% of students in a graduate program are provided support.
-
-The Graduate Student Support widget provides the number of graduate students receiving TAs and RAs for a given semester, as well as the number of graduate students not receiving any support. 
-
-This widget can provide trends in graduate student support over time. Ideally, the trend is constant or increasing. 
-
-If peer departments are specified, then those departments can be queried and the results integrated into the widget so that these numbers can be compared to peers.
+  * [Graduate Student Support](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Widget:-Graduate-Student-Support)
 
 
-Teaching
+## Teaching
 
-  * CourseEvalResponse (for each "common question" appearing on all course evals for the department's courses)
+CourseEvalResponse (for each "common question" appearing on all course evals for the department's courses)
 
-Research
+## Research
 
   * Grants
   * Publications
 
-Student Mentorship
+## Student Mentorship
+
   * Mentorship
 
-Service
+## Service
 
   * Service
