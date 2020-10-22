@@ -8,7 +8,7 @@ The Dashboard will also provide a way for a user to download Widget Data as one 
 
 ## Widget Overview
 
-### Department-level State
+### Department-level metrics
 
 The following widgets provide a sense for the "state" of the Department that cannot be broken down to individual faculty member data. 
 
@@ -18,19 +18,17 @@ The following widgets provide a sense for the "state" of the Department that can
   * [Time to Degree](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Widget:-Time-To-Degree)
   * [Graduate Student Support](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Widget:-Graduate-Student-Support)
 
-
 ## Teaching
 
-CourseEvalResponse (for each "common question" appearing on all course evals for the department's courses)
+Widgets associated with teaching are intended to provide insight into the educational experience of undergraduates and graduate students. These metrics should provide "baselines" as well as identify outliers in order to support interventions when appropriate.
+
+  * CourseEvalResponse
+  * Mentorship
 
 ## Research
 
   * Grants
   * Publications
-
-## Student Mentorship
-
-  * Mentorship
 
 ## Service
 
