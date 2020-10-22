@@ -4,7 +4,7 @@ Introduction
   * [Privacy and PII](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Privacy)
 
 Data Model
-  * Overview
+  * [Overview](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Overview-(Data-Model))
   * Definition: Course
   * Definition: Instructor
   * [Measure: Graduate](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Measure.Graduate)
