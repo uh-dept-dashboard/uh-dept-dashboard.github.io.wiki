@@ -17,7 +17,7 @@ Each Graduate measurement provides data about a specific graduate from the depar
 
 ## Notes
   
-  * All but Semester and AY could be missing.
+  * All but Degree, Semester, and AY could be missing.
 
 ## Example widgets
 
