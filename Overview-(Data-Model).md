@@ -8,3 +8,10 @@ The UH Department Dashboard is based on the idea of a "tool chain":
 
 This section of the documentation describes the "data model", which is essentially the structure of data in the Widget Data files. Documenting the data model helps ensure that different developers can expand and manage the tool chain effectively.
 
+There are two kinds of entities in the data model:
+
+  1. Definitions are essentially ways to provide "foreign keys", and connect one data file's contents to another's. Definitions are generally manually generated and maintained. 
+
+  2. Measures are atomic data items that are extracted from Download Data files and stored in Widget Data files. 
+
+
