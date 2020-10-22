@@ -20,11 +20,11 @@ Retention can be visualized as a snapshot for a single semester or AY, or as a t
 
 (Other ways to represent retention would be the percentage of students in the previous semester that are taking an ICS course this semester, or the percentage of students at a given level who eventually graduate.)
 
-**Graduates.**  It is important for departments to know changes in the number of graduates over time, as well as the proportion of graduates that are women and members of underrepresented groups.  The Graduates widget visualizes this information.
+**Graduation Rate.**  It is important for departments to know changes in the number of graduates over time, as well as the proportion of graduates that are women and members of underrepresented groups.  The Graduation Rate widget visualizes this information.
 
 The widget provides filtering to break down graduates by degree (B.A., B.S., M.S., PH.D).
 
-Graduates can be visualized as a snapshot for a single semester or AY, or as a trend over time. 
+Graduation Rate can be visualized as a snapshot for a single semester or AY, or (more usefully) as a trend over time. 
 
 **Ranking.** A department's ranking is important for attracting undergraduates, graduate students, and faculty.  There are a variety of mechanisms for assessing reputation.  The much maligned US News and World Report rankings are nevertheless the go-to guide for parents and high school students, and so the Department's ranking there will have a significant impact on whether students decide to attend UH or go to a mainland school.
 
@@ -36,7 +36,9 @@ In many cases, the absolute value of a ranking is difficult to assess without re
 
 Ranking can be shown as a snapshot for a given AY, as well as a trend over time.
 
-**Time to Degree.**
+This widget does not differentiate ranking for undergraduate vs graduate degree program. 
+
+**Time to Degree.** All (undergraduate) degree programs at the University of Hawaii are designed to be completed in eight semesters. 
 
 **Graduate Student Support.**
 
