@@ -6,6 +6,7 @@ Each Graduate measurement provides data about a specific graduate from the depar
 
 | Field Name | Type | Example |
 | ---------- | ---- | ------- |
+| Degree    | String | "B.S.", "B.A.", "M.S.", "PH.D." |
 | Semester   | Semester ID | "Fall 2017" |
 | AY         | Integer | 2017 |
 | Gender     | String | "Male", "Female", "N/A" |
