@@ -3,13 +3,6 @@ Introduction
   * [Design constraints](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Design-Constraints)
   * [Privacy and PII](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Privacy)
 
-Data Model
-  * [Overview](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Overview-(Data-Model))
-  * [Definition: Course](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Definition:-Course)
-  * [Definition: Semester](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Definition:-Semester)
-  * [Definition: Faculty](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Definition:-Faculty)
-  * [Measure: Graduate](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Measure:-Graduate)
-
 Widgets
   * [Overview](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Overview-(Widgets))
   * [Retention](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Widget:-Retention)
@@ -17,3 +10,10 @@ Widgets
   * [Ranking](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Widget:-Ranking)
   * [Time to Degree](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Widget:-Time-To-Degree)
   * [Graduate Student Support](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Widget:-Graduate-Student-Support)
+
+Data Model
+  * [Overview](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Overview-(Data-Model))
+  * [Definition: Course](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Definition:-Course)
+  * [Definition: Semester](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Definition:-Semester)
+  * [Definition: Faculty](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Definition:-Faculty)
+  * [Measure: Graduate](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Measure:-Graduate)
