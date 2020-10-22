@@ -11,5 +11,5 @@ Data Model
   * [Measure: Graduate](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Measure:-Graduate)
 
 Widgets
-  * Overview
+  * [Overview](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Overview-(Widgets))
   * Widget: YY
