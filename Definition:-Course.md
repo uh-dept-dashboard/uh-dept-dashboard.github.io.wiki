@@ -6,7 +6,16 @@ Several UH sources for "Download" data will provide information about courses.  
 
 | Field Name | Type | Example |
 | ---------- | ---- | ------- |
-| ShortName  | String | "ICS 211" |
+| ID         | String | "ICS 211" |
 | Number     | Integer | 211 |
-| LongName   | String | "Introduction to Programming II" |
+| Name       | String | "Introduction to Programming II" |
+
+Notes:
+  * The ID field is a unique key for the course. Other Widget Data can use this ID string to indicate the course.
+  * We can create "slugs" from IDs by replacing spaces by underscores: "ICS 211" becomes "ICS_211".
+  * The Number is used to aggregate courses by level (100-level, 200-level, 300-level, etc).  
+
+
+
+
 
