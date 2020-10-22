@@ -18,6 +18,8 @@ The widget provides filtering to visualize retention for women and for underrepr
 
 Retention can be visualized as a snapshot for a single semester or AY, or as a trend over time. 
 
+When national data is available on retention, then this can be integrated into the widget to provide a comparison of how well the department is doing relative to national statistics.
+
 (Other ways to represent retention would be the percentage of students in the previous semester that are taking an ICS course this semester, or the percentage of students at a given level who eventually graduate.)
 
 **Graduation Rate.**  It is important for departments to know changes in the number of graduates over time, as well as the proportion of graduates that are women and members of underrepresented groups.  The Graduation Rate widget visualizes this information.
