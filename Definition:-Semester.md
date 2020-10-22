@@ -17,8 +17,3 @@ Several UH sources for "Download" data will provide information related to a spe
   * The ID field is a unique key for a semester. Other Widget Data can use this ID string to indicate a semester.
   * We can create "slugs" from IDs by replacing spaces by underscores: "Spring 2018" becomes "spring_2018".
   * AY indicates Academic Year. An academic year starts in the Fall and is followed by Spring and Summer.  So, AY 2017 refers to Fall 2017, Spring 2018, and Summer 2018.
-
-
-
-
-
