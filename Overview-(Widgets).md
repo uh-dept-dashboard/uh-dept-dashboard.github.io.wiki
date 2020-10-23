@@ -19,6 +19,7 @@ The following widgets provide a sense for the "state" of the Department that can
   * [Ranking](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Widget:-Ranking)
   * [Time to Degree](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Widget:-Time-To-Degree)
   * [Graduate Student Support](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Widget:-Graduate-Student-Support)
+  * Enrollment
 
 ## Teaching
 
@@ -26,11 +27,17 @@ Widgets associated with teaching are intended to provide insight into the educat
 
   * CourseEvalResponse
   * Mentorship
+  * Internships
 
 ## Research
 
-  * Grants
+  * Grants (Proposed and Awarded)
+  * Expenditures
   * Publications
+  * GradAdmissions
+  * Citations (and h-index)
+  * Patents
+  * IndustrialCollaborations
 
 ## Service
 
