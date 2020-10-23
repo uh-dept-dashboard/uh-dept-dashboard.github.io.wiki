@@ -27,6 +27,17 @@ The external review of the Information and Computer Science reveals interesting 
 
 "At the graduate level, students feel they have few advisors to choose from. Because of the low level of research funding, new PhD students are supported as Graduate Teaching Assistants (GTAs), so don’t have the opportunity to get involved in research early, delaying their maturity as researchers. GTAs feel that they are over-worked, leaving them little time for more creative/constructive activities."
 
+*On the computation of attrition:*
+
+"We noted in the main body of the report that steps have been taken recently that have significantly reduced the attrition rate of undergraduates at all levels. To determine this, we viewed attrition in a way that differed from the charts we were provided in two ways:
+
+  * First, for any particular cohort (i.e., for students who arrived in a particular year), we computed the attrition in a particular year (e.g., the attrition in the third year) as a percentage of the students who entered that year, rather than as a percentage of the students who entered as freshmen.
+  * Second, for each calendar year, we looked at the attrition in students’ first year, in students’ second year, in students’ third year, etc. This allowed us to look for changes in overall retention in a particular year."
+
+*On the need for accurate data:*
+
+"Preparation for the review would have been facilitated by more accurate data. We encountered many inconsistencies in the tallies of research awards – probably due to the fact that faculty are associated with multiple units, and awards are attributed in different ways at different times. But we even had to dig in order to determine the active faculty in ICS."
+
 *Their recommendations:*
 
   1. "Increase the number of Computer Science graduates from UH Mānoa. 
