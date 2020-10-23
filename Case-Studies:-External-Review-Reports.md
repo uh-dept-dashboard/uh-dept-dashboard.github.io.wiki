@@ -8,7 +8,7 @@ The external review of the Information and Computer Science reveals interesting 
 
 "In an attempt to quantify this, we compared the data we were provided for ICS with the data reported in the [Computing Research Association’s 2018 Taulbee Survey](https://cra.org/resources/taulbee-survey/) for 29 Computer Science programs at public universities with 15-25 faculty. (Note that many of these programs are not at R1 universities such as UH Mānoa, where one would expect a higher level of performance.)"
 
-*On useful metrics:* 
+*On metrics needing improvement:* 
 
   * "The number of Bachelors degrees granted annually per tenure-track faculty member in ICS (including the BS in CS and the BA in ICS) is 72% of the median of these other programs. 
   * Annual Masters degrees granted per tenure-track faculty member (including the MS in CS but not the MLISc) are only 1/3 of the median. 
