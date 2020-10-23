@@ -29,8 +29,6 @@ Widgets associated with teaching are intended to provide insight into the educat
   * Mentorship
   * Internships
 
-Note: the external review found: "At the graduate level, students feel they have few advisors to choose from. Because of the low level of research funding, new PhD students are supported as Graduate Teaching Assistants (GTAs), so don’t have the opportunity to get involved in research early, delaying their maturity as researchers. GTAs feel that they are over-worked, leaving them little time for more creative/constructive activities."
-
 ## Research
 
   * Grants (Proposed and Awarded)
