@@ -2,6 +2,7 @@ Introduction
   * [Overview](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki)
   * [Design constraints](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Design-Constraints)
   * [Privacy and PII](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Privacy)
+  * [Case Studies: External Review Reports](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Case-Studies:-External-Review-Reports)
 
 Widgets
   * [Overview](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Overview-(Widgets))
