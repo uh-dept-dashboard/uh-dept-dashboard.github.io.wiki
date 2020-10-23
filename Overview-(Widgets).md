@@ -29,6 +29,8 @@ Widgets associated with teaching are intended to provide insight into the educat
   * Mentorship
   * Internships
 
+Note: the external review found: "At the graduate level, students feel they have few advisors to choose from. Because of the low level of research funding, new PhD students are supported as Graduate Teaching Assistants (GTAs), so don’t have the opportunity to get involved in research early, delaying their maturity as researchers. GTAs feel that they are over-worked, leaving them little time for more creative/constructive activities."
+
 ## Research
 
   * Grants (Proposed and Awarded)
@@ -38,6 +40,8 @@ Widgets associated with teaching are intended to provide insight into the educat
   * Citations (and h-index)
   * Patents
   * IndustrialCollaborations
+
+Note: the external review of ICS found "Annual research expenditures per faculty member are 84% of the median, but this is largely due to only 3 faculty members. Half of the ICS faculty has not had any external research support in the past 5 years, and several others have had non-zero but very small levels of external support."  
 
 ## Service
 
