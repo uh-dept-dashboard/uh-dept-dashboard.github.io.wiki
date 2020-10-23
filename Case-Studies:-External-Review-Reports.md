@@ -10,13 +10,10 @@ The external review of the Information and Computer Science reveals interesting 
 
 *On useful metrics:* 
 
-  * The number of Bachelors degrees granted annually per tenure-track faculty member in ICS (including the BS in CS and the BA in ICS) is 72% of the median of these other programs. 
-
+  * "The number of Bachelors degrees granted annually per tenure-track faculty member in ICS (including the BS in CS and the BA in ICS) is 72% of the median of these other programs. 
   * Annual Masters degrees granted per tenure-track faculty member (including the MS in CS but not the MLISc) are only 1/3 of the median. 
-
   * Annual PhD degrees granted per tenure-track faculty member (including the PhD in CS and an appropriate proportion of the PhD in C&IS) also are roughly 1/3 of the median. 
-
-  * Annual research expenditures per faculty member are 84% of the median, but this is largely due to only 3 faculty members. Half of the ICS faculty has not had any external research support in the past 5 years, and several others have had non-zero but very small levels of external support.
+  * Annual research expenditures per faculty member are 84% of the median, but this is largely due to only 3 faculty members. Half of the ICS faculty has not had any external research support in the past 5 years, and several others have had non-zero but very small levels of external support."
 
 *On student preparation:*
 
@@ -28,13 +25,13 @@ The external review of the Information and Computer Science reveals interesting 
 
 *Their recommendations:*
 
-  1. Increase the number of Computer Science graduates from UH Mānoa. 
+  1. "Increase the number of Computer Science graduates from UH Mānoa. 
   2. Increase the employability of UH Mānoa Computer Science graduates, with emphasis on
 local private sector and public sector employers. 
   3. Increase interdisciplinary research collaboration by Computer Science faculty.
   4. Increase engagement with external public sector and private sector entities.
   5. Increase the faculty productivity in terms of PhD production, research expenditures, etc.
-  6. Increase entrepreneurial activities of CS faculty and students.
+  6. Increase entrepreneurial activities of CS faculty and students."
 
 
 
