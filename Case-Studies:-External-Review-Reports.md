@@ -23,6 +23,10 @@ The external review of the Information and Computer Science reveals interesting 
 
 "We heard from external constituencies – from elsewhere in the university, and from the outside community – that engagement is limited. These external constituencies want greater engagement, and are willing to invest in achieving it."
 
+*On graduate students:*
+
+"At the graduate level, students feel they have few advisors to choose from. Because of the low level of research funding, new PhD students are supported as Graduate Teaching Assistants (GTAs), so don’t have the opportunity to get involved in research early, delaying their maturity as researchers. GTAs feel that they are over-worked, leaving them little time for more creative/constructive activities."
+
 *Their recommendations:*
 
   1. "Increase the number of Computer Science graduates from UH Mānoa. 
