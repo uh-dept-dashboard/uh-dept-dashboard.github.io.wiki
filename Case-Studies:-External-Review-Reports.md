@@ -2,11 +2,13 @@ To see the potential for a dashboard to aid in UH departmental assessment and im
 
 ## ICS Review (2019)
 
-The external review of the Information and Computer Science reveals interesting ways to specify peer institutions as well as useful metrics.
+The external review of the Information and Computer Science reveals a number of potential elements and applications of a department dashboard:
 
 *On peer institutions:*
 
-"In an attempt to quantify this, we compared the data we were provided for ICS with the data reported in the [Computing Research Association’s 2018 Taulbee Survey](https://cra.org/resources/taulbee-survey/) for 29 Computer Science programs at public universities with 15-25 faculty. (Note that many of these programs are not at R1 universities such as UH Mānoa, where one would expect a higher level of performance.)"
+"In an attempt to quantify [ICS performance as a department], we compared the data we were provided for ICS with the data reported in the [Computing Research Association’s 2018 Taulbee Survey](https://cra.org/resources/taulbee-survey/) for 29 Computer Science programs at public universities with 15-25 faculty. (Note that many of these programs are not at R1 universities such as UH Mānoa, where one would expect a higher level of performance.)"
+
+
 
 *On metrics needing improvement:* 
 
