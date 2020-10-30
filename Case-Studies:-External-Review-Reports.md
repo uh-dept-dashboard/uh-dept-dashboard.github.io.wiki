@@ -106,7 +106,21 @@ One way to address this is a short, annual, confidential questionnaire distribut
 
 *On gender inequity and the workplace environment:*
 
-The one year review states: "Of all the interviews run by the visiting committee, none was more striking than the meeting with the Women in SOEST (WiS) group, who had provided a document – signed by more than 70 individuals – listing concerns regarding gender inequity and the workplace environment at SOEST. 
+The one year review states: "Of all the interviews run by the visiting committee, none was more striking than the meeting with the Women in SOEST (WiS) group, who had provided a document – signed by more than 70 individuals – listing concerns regarding gender inequity and the workplace environment at SOEST."
+
+Again, steps have been taken to change the environment as well as the formation of focus groups, a Search Advocate workshop, and reaching out to a Marine Sciences BIPOC group. 
+
+If these activities could result in a yearly confidential questionnaire, with aggregate results available through a widget, then a dashboard could provide visibility into the success of initiatives to address the workplace environment.
+
+*On budget and budget policies:*
+
+The one year review states: "The Department of Oceanography believes the SOEST budget and budget policies should all be available online in one accessible place to assure transparency."
+
+Dashboard!
+
+
+
+
 
 
 
