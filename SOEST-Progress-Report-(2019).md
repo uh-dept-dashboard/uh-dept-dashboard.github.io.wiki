@@ -1,4 +1,4 @@
-The [2018 External Review of SOEST], and the [2019 One Year Progress Report](https://manoa.hawaii.edu/ovcaa/wp-content/uploads/2020/10/SOEST-One-Year-Progress-Report.pdf), provides the following ideas for a departmental dashboard. In the case of SOEST, it might be useful to have individual dashboards for each department, plus a college-level dashboard to track aggregate numbers.
+The [2018 External Review of SOEST](https://manoa.hawaii.edu/ovcaa/wp-content/uploads/2020/03/external_reviewers_report_soest.pdf), and the [2019 One Year Progress Report](https://manoa.hawaii.edu/ovcaa/wp-content/uploads/2020/10/SOEST-One-Year-Progress-Report.pdf), provides the following ideas for a departmental dashboard. In the case of SOEST, it might be useful to have individual dashboards for each department, plus a college-level dashboard to track aggregate numbers.
 
 
 *On Faculty and staff positions:*
