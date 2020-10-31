@@ -2,4 +2,4 @@ The School of Social Work's [2020 One Year Progress Report](https://manoa.hawaii
 
 *On extramural funding:*
 
-From the one year progress report: "[Recommendation:] Seek increased support for extramural grant preparation from the Office of the Vice Chancellor for Research at UHM.  [In response:] The School continues to provide support for faculty members to secure extramural funding and build their research portfolios as success in these areas would naturally benefit the PhD students and program. The current and next several years will yield one of the highest levels of extramural funding support for social work in its 80+ year history."
+From the one year progress report: Recommendation: "Seek increased support for extramural grant preparation from the Office of the Vice Chancellor for Research at UHM."  In response: "The School continues to provide support for faculty members to secure extramural funding and build their research portfolios as success in these areas would naturally benefit the PhD students and program. The current and next several years will yield one of the highest levels of extramural funding support for social work in its 80+ year history."
