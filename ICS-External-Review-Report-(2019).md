@@ -1,4 +1,4 @@
-The external review of the Information and Computer Science reveals a number of potential measures, visualizations, and applications for helping a department to improve through a dashboard:
+The [2019 External Review of Information and Computer Science](https://manoa.hawaii.edu/ovcaa/wp-content/uploads/2020/09/Computing-Review-Team-Report.pdf) reveals a number of potential measures, visualizations, and applications for helping a department to improve through a dashboard:
 
 *On peer institutions:*
 
