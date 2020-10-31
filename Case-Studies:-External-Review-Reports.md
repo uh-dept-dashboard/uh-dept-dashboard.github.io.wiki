@@ -1,6 +1,6 @@
 To see the potential for a dashboard to aid in UH departmental assessment and improvement, it is useful to study program review documents. These documents are available at: https://manoa.hawaii.edu/ovcaa/program-approval-review/previous-reviews/
 
-## ICS Review (2019)
+## ICS External Review Report (2019)
 
 The external review of the Information and Computer Science reveals a number of potential measures, visualizations, and applications for helping a department to improve through a dashboard:
 
