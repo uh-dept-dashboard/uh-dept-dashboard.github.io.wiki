@@ -3,9 +3,7 @@ Introduction
   * [Design constraints](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Design-Constraints)
   * [Privacy and PII](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Privacy)
   * [Case Studies: External Review Reports](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Case-Studies:-External-Review-Reports)
-    * [Information and Computer Sciences](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Case-Studies:-External-Review-Reports)
-    * [SOEST](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Case-Studies:-External-Review-Reports)
-
+ 
 Widgets
   * [Overview](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Overview-(Widgets))
   * [Retention](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Widget:-Retention)
