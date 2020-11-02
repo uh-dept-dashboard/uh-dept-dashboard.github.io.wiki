@@ -6,6 +6,7 @@ Introduction
     * [ICS External Review](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/ICS-External-Review-Report-(2019))
     * [SOEST Progress Report](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/SOEST-Progress-Report-(2019))
     * [Social Work Progress Report](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/School-of-Social-Work-One-Year-Progress-Report-(2020))
+    * [TIM Progress Report](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Travel-and-Industry-Management-Three-Year-Progress-Report)
  
 Widgets
   * [Overview](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Overview-(Widgets))
