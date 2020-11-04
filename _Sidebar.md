@@ -2,7 +2,7 @@ Introduction
   * [Overview](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki)
   * [Design constraints](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Design-Constraints)
   * [Privacy and PII](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Privacy)
-  * [Case Studies](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Case-Studies)
+  * [Requirements Analysis](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Requirements-Analysis)
     * [ICS External Review](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/ICS-External-Review-Report-(2019))
     * [SOEST Progress Report](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/SOEST-Progress-Report-(2019))
     * [Social Work Progress Report](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/School-of-Social-Work-One-Year-Progress-Report-(2020))
