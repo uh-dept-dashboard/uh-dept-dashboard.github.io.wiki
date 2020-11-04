@@ -1,3 +1,0 @@
-In order to obtain a broader perspective on the potential for a department dashboard to support UH faculty, I reviewed documents from the [OVCAA Program Approval and Review site](https://manoa.hawaii.edu/ovcaa/program-approval-review/previous-reviews/).
-
-The following sections provide my perspective on the opportunities for a department dashboard to provide information useful to program review and improvement.
