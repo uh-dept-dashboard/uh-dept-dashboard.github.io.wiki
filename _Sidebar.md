@@ -9,6 +9,7 @@ Introduction
     * [TIM Progress Report](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Travel-and-Industry-Management-Three-Year-Progress-Report)
     * [Nursing Progress Report](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/School-of-Nursing-One-Year-Progress-Report-(2017))
     * [Social Sciences Progress Report](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/College-of-Social-Sciences-Program-Review-Three-Year-Update-(2020))
+    * [SPAS Progress Report](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/School-of-Pacific-and-Asian-Studies-Three-Year-Progress-Report-(2019))
  
 Widgets
   * [Overview](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Overview-(Widgets))
