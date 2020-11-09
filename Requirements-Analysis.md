@@ -4,7 +4,7 @@ Documentation from the review of seven academic programs (ICS, SOEST, Social Wor
 
 The following sections describe findings from each of the seven reviews. Here are some of the measures and assessments that were found to be meaningful across multiple units.
 
-## Basic Measures
+## Base Measures
 
 **Student Semester Hours (SSH).** The total SSH delivered each AY by an academic unit is one key measure of the "reach" of a program to UH students.  Units strive to keep SSH level or to increase it.  Decreasing SSH is not seen as a positive trend. SSH categories include undergraduate and graduate.
 
