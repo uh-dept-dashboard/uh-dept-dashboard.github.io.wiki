@@ -6,13 +6,17 @@ The following sections describe findings from each of the seven reviews. Here ar
 
 ## Basic Measures
 
-**Student Semester Hours (SSH).** The total SSH delivered each semester by an academic unit is one key measure of the "reach" of a program to UH students.  Units strive to keep SSH level or to increase it.  Decreasing SSH is not seen as a positive trend.
+**Student Semester Hours (SSH).** The total SSH delivered each AY by an academic unit is one key measure of the "reach" of a program to UH students.  Units strive to keep SSH level or to increase it.  Decreasing SSH is not seen as a positive trend. SSH categories include undergraduate and graduate.
 
-**(Faculty) Full Time Equivalents (FTE).**  Most reviews also discussed issues around faculty staffing, often in the context of upcoming faculty retirements and the worry that the unit would not be able to hire replacements. Decreasing FTE is not seen as a positive trend. Note that not all FTEs are the same: some units distinguish tenure track hires from non-tenure track. So, the dashboard should provide measures that count total FTEs available to a unit, as well as breakdowns by type (tenure track vs. non-tenure track). 
+**(Faculty) Full Time Equivalents (FTE).**  Most reviews also discussed issues around faculty staffing per AY, often in the context of upcoming faculty retirements and the worry that the unit would not be able to hire replacements. Decreasing FTE is not seen as a positive trend. Note that not all FTEs are the same: some units distinguish tenure track hires from non-tenure track. So, the dashboard should provide measures that count total FTEs available to a unit, as well as breakdowns by type (tenure track vs. non-tenure track). 
 
-**Extramural Funding.** All units attached importance to extramural funding, though some units appeared to focus on improving the number of proposals submitted as opposed to the actual amount of extramural funding received in a given year. This indicates that the dashboard should provide a few different measures related to extramural funding: the number of proposals submitted, the dollar value of proposals submitted, as well as the total number and dollar value of proposals funded.
+**Extramural Funding.** All units attached importance to extramural funding per AY, though some units appeared to focus on improving the number of proposals submitted as opposed to the actual amount of extramural funding received in a given year. This indicates that the dashboard should provide a few different measures related to extramural funding: the number of proposals submitted, the dollar value of proposals submitted, as well as the total number and dollar value of proposals funded.
 
-## Derived Measures
+**Graduates.** The number of graduates per AY, at both undergraduate and graduate levels, is a key measure of the impact of the program. 
+
+**Retention.**  Several programs viewed retention as an important issue. Retention is the number students beginning a program who go on to complete it.  Ideally, 
+
+## Normalizing the measures by FTE
 
 **SSH per FTE.** A natural extension of these two measures is a "normalized" count of SSH.  This is a *partial* measure of faculty productivity with respect to education. Whether a change in SSH/FTE is positive or negative depends upon its impact on the quality of education. 
 
