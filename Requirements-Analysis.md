@@ -1,3 +1,16 @@
-In order to obtain a broader perspective on the requirements for a dashboard that would support improvements to a unit's functioning, I reviewed documents from the [OVCAA Program Approval and Review site](https://manoa.hawaii.edu/ovcaa/program-approval-review/previous-reviews/).
+The [OVCAA Program Approval and Review site](https://manoa.hawaii.edu/ovcaa/program-approval-review/previous-reviews/) provides a number of documents that provide insight into the kinds of improvement goals found important by various academic units at the University of Hawaii.
 
-The following sections provide my perspective on the opportunities for a dashboard to provide information useful to program review and improvement.
+Documentation from the review of seven academic programs (ICS, SOEST, Social Work, TIM, Nursing, Social Sciences, Pacific/Asian Studies) have been analyzed to generate proposals for measures and assessment mechanisms that appear amenable to visualization and tracking using a dashboard. 
+
+The following sections describe findings from each of the seven reviews. Here are some of the measures and assessments that were found to be meaningful across multiple units.
+
+**Student Semester Hours (SSH).** The total SSH delivered each semester by an academic unit is one key measure of the "reach" of a program to UH students.  Units strive to keep SSH level or to increase it.  Decreasing SSH is not seen as a positive trend.
+
+**(Faculty) Full Time Equivalents (FTE)**  Most reviews also discussed issues around faculty staffing, often in the context of upcoming faculty retirements and the worry that the unit would not be able to hire replacements. Decreasing FTE is not seen as a positive trend. Note that not all FTEs are the same: some units distinguish tenure track hires from non-tenure track. So, this measure needs to count both total FTEs available to a unit, as well as their type (tenure track vs. non-tenure track). 
+
+**SSH per FTE.** A natural extension of these two measures is a "normalized" count of SSH.  This is a *partial* measure of faculty productivity with respect to education. Whether a change in SSH/FTE is positive or negative depends upon its impact on the quality of education.
+
+
+
+
+
