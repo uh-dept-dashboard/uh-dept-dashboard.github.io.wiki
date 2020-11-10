@@ -14,7 +14,9 @@ The following sections describe findings from each of the seven reviews. Here ar
 
 **Graduates.** The number of graduates per AY, at both undergraduate and graduate levels, is a key measure of the impact of the program. 
 
-**Retention.**  Several programs viewed retention as an important issue. Retention is the number students beginning a program who go on to complete it.  Ideally, 
+**Retention.**  Several programs viewed retention as an important issue. Retention is the percentage of students beginning a program who go on to complete it.  A low retention rate could be due to any number of factors, but in general, a low retention rate indicates an opportunity to improve the degree process in some manner.
+
+**Diversity.** STEM programs in particular view diversity (both in terms of women and underrepresented groups) as a challenge. To better understand the issue, one can measure the total numbers as well as percentage of women and underrepresented groups at various points in the educational program (i.e. admission, 100-level, 200-level, 300-level, 400-level, undergraduate degrees, and graduate admissions and degree).
 
 ## Normalizing the measures by FTE
 
