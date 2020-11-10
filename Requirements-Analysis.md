@@ -1,10 +1,12 @@
 The [OVCAA Program Approval and Review site](https://manoa.hawaii.edu/ovcaa/program-approval-review/previous-reviews/) contains a number of documents that provide insight into the kinds of improvement goals found important by various academic units at the University of Hawaii.
 
-Documentation from the review of seven academic programs (ICS, SOEST, Social Work, TIM, Nursing, Social Sciences, Pacific/Asian Studies) have been analyzed to generate proposals for measures and assessment mechanisms that appear amenable to visualization and tracking using a dashboard. 
+I analyzed documentation from the reviews of seven academic programs (ICS, SOEST, Social Work, TIM, Nursing, Social Sciences, Pacific/Asian Studies) to generate proposals for measures and assessment mechanisms that appear amenable to visualization and tracking using a dashboard. 
 
-The following sections describe findings from each of the seven reviews. Here are some of the measures and assessments that were found to be meaningful across multiple units.
+The following sections describe findings from each of the seven reviews. 
 
-## Base Measures
+## Basic Measures
+
+The following measures were found to be important in multiple reviews:
 
 **Student Semester Hours (SSH).** The total SSH delivered each AY by an academic unit is one key measure of the "reach" of a program to UH students.  Units strive to keep SSH level or to increase it.  Decreasing SSH is not seen as a positive trend. SSH categories include undergraduate and graduate.
 
@@ -17,6 +19,20 @@ The following sections describe findings from each of the seven reviews. Here ar
 **Retention.**  Several programs viewed retention as an important issue. Retention is the percentage of students beginning a program who go on to complete it.  A low retention rate could be due to any number of factors, but in general, a low retention rate indicates an opportunity to improve the degree process in some manner.
 
 **Diversity.** STEM programs in particular view diversity (both in terms of women and underrepresented groups) as a challenge. To better understand the issue, one can measure the total numbers as well as percentage of women and underrepresented groups at various points in the educational program (i.e. admission, 100-level, 200-level, 300-level, 400-level, undergraduate degrees, and graduate admissions and degree).
+
+**Scholarly publications.** Several of the reviews stressed the importance of faculty productivity with respect to publications. Some programs further focused on the quality of the publication venue as an important feature. So, both "quantity" and "quality" of publications per AY appear important to track, though "quality" in particular will have a department-specific definition.
+
+**Graduate Student Support.** Many of the reviews indicated the importance of maintaining or increasing graduate student support, either through intramural funding or through extramural funding. So, an important measure is one that tracks the total number of graduate FTEs supported per AY, as well as whether the source of that support was intramural or extramural. SOEST extended that to the numbers of Post-Docs, and the livability of their compensation package. 
+
+## Assessment measures
+
+
+
+
+
+
+
+
 
 ## Normalizing the measures by FTE
 
