@@ -4,9 +4,9 @@ I analyzed documentation from the reviews of seven academic programs (ICS, SOEST
 
 The following sections describe findings from each of the seven reviews. 
 
-## Basic Measures
+## "Demographic" Measures
 
-The following measures were found to be important in multiple reviews:
+The following measures characterizing the overall structure of the department were found to be important in multiple reviews:
 
 **Student Semester Hours (SSH).** The total SSH delivered each AY by an academic unit is one key measure of the "reach" of a program to UH students.  Units strive to keep SSH level or to increase it.  Decreasing SSH is not seen as a positive trend. SSH categories include undergraduate and graduate.
 
@@ -24,19 +24,18 @@ The following measures were found to be important in multiple reviews:
 
 **Graduate Student Support.** Many of the reviews indicated the importance of maintaining or increasing graduate student support, either through intramural funding or through extramural funding. So, an important measure is one that tracks the total number of graduate FTEs supported per AY, as well as whether the source of that support was intramural or extramural. SOEST extended that to the numbers of Post-Docs, and the livability of their compensation package. 
 
+**"Normalizing" the measures via FTE.** For many of these measures, a natural extension is to create a derived measure which normalizes a base measure with respect to faculty FTE.  For example, SSH per FTE, Extramural funding per FTE, and Supported grad students per FTE.  This provides a kind of *partial* measure of faculty productivity with respect to the base measure. It's partial because it, by itself, does not indicate whether changes in the derived measure are good or bad.  For example, whether a change in SSH/FTE is positive or negative depends upon its impact on the quality of education. That said, a change in the normalized measure is useful, because it indicates that something is going on and worthy of further investigation.
+
 ## Assessment measures
 
+Several reviews indicated program goals that could be assessed via surveys given either as part of the course evaluation process, or as part of an "Exit Interview" with graduating seniors or graduate students. 
+
+**Department-wide Course Evaluation Questions.** Several reviews indicated goals regarding the curriculum that could be assessed through the incorporation of department-wide questions into the end-of-semester course evaluation process.  For example, "As a professional student, I found this course attractive and compatible with my work life" (SPAS). 
+
+**Exit Questionnaire.** The institution of a standard exit questionnaire for graduating students can provide answers to several questions found important in reviews.  For example: "Are you going on to a post-doc?" (Nursing), "Did you take part in an internship during your degree program?" (Social Sciences, ICS), 
 
 
 
-
-
-
-
-
-## Normalizing the measures by FTE
-
-**SSH per FTE.** A natural extension of these two measures is a "normalized" count of SSH.  This is a *partial* measure of faculty productivity with respect to education. Whether a change in SSH/FTE is positive or negative depends upon its impact on the quality of education. 
 
 
 
