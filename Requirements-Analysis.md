@@ -4,9 +4,9 @@ I analyzed documentation from the reviews of seven academic programs (ICS, SOEST
 
 The following sections describe findings from each of the seven reviews. 
 
-## "Demographic" Measures
+## Measures of "health" and "performance"
 
-The following measures characterizing the overall structure of the department were found to be important in multiple reviews:
+This section presents measures that appear in multiple review documents.  They appear to provide a rough indication of department "health". Much like a medical thermometer, a "normal" reading for any of the following measures does not guarantee the absence of problems, and an "abnormal" reading does not provide insight into the underlying causal factors.  That said, just like a temperature reading, the following measures are relatively easy to collect and, in combination with other information, can be combined together to provide useful insight.
 
 **Student Semester Hours (SSH).** The total SSH delivered each AY by an academic unit is one key measure of the "reach" of a program to UH students.  Units strive to keep SSH level or to increase it.  Decreasing SSH is not seen as a positive trend. SSH categories include undergraduate and graduate.
 
@@ -26,7 +26,9 @@ The following measures characterizing the overall structure of the department we
 
 **"Normalizing" the measures via FTE.** For many of these measures, a natural extension is to create a derived measure which normalizes a base measure with respect to faculty FTE.  For example, SSH per FTE, Extramural funding per FTE, and Supported grad students per FTE.  This provides a kind of *partial* measure of faculty productivity with respect to the base measure. It's partial because it, by itself, does not indicate whether changes in the derived measure are good or bad.  For example, whether a change in SSH/FTE is positive or negative depends upon its impact on the quality of education. That said, a change in the normalized measure is useful, because it indicates that something is going on and worthy of further investigation.
 
-## Assessment measures
+## Measures of "quality"
+
+The above measure are not sufficient to answer a simple but important question: "Is the department doing a good job?" Obviously, what constitutes a "good job" is defined differently by different departments. In addition, different departments confront different barriers to achieving what they consider to be a good job.
 
 Several reviews indicated program goals that could be assessed via surveys given either as part of the course evaluation process, or as part of an "Exit Interview" with graduating seniors or graduate students. 
 
