@@ -28,18 +28,13 @@ This section presents measures that appear in multiple review documents.  Severa
 
 ## Measures of "quality"
 
-The above measure are not sufficient to answer a simple but important question: "Is the department doing a good job?" Obviously, what constitutes a "good job" is defined differently by different departments. In addition, different departments confront different barriers to achieving what they consider to be a good job. But all of the reviews indicate that departments have goals beyond "health" and "performance": they want to (at least) maintain if not improve the "quality" of their research, education, and/or service to the community.
+The above measures are not sufficient to answer a simple but important question: "Is the department doing a good job?" Obviously, what constitutes a "good job" is defined differently by different departments. In addition, different departments confront different barriers to achieving what they consider to be a good job. But all of the reviews indicate that departments have goals beyond "health" and "performance": they want to (at least) maintain if not improve the "quality" of their research, education, and/or service to the community.
 
-Quality is problematic to define, let alone measure. Upon analysis of the reviews, it appears to me that the most straightforward and practical way to gain insight into many of the "quality" issues raised by departments is through periodic assessment questionnaires to the impacted stakeholder groups. 
+Quality is problematic to define, let alone measure. Upon analysis of the reviews, it appears to me that the most straightforward and practical way to gain insight into many of the "quality" issues raised by departments is through periodic assessment of impacted stakeholder groups. 
 
 **Department-wide Course Evaluation Questions.** Several reviews indicated goals regarding the curriculum that could be assessed through the incorporation of department-wide questions into the end-of-semester course evaluation process.  For example, "As a professional student, I found this course attractive and compatible with my work life" (SPAS). 
 
-**Exit Questionnaire.** The institution of a standard exit questionnaire for graduating students can provide answers to several questions found important in reviews.  For example: "Are you going on to a post-doc?" (Nursing), "Did you take part in an internship during your degree program?" (Social Sciences, ICS), 
+**Student Exit Questionnaire.** The institution of a standard exit questionnaire for graduating students can provide answers to several questions found important in reviews.  For example: "Are you going on to a post-doc?" (Nursing), and "Did you take part in an internship during your degree program?" (Social Sciences, ICS).
 
-
-
-
-
-
-
+**Biennial Community Surveys.** The above assessments provide insight into the quality of education from the student perspective. Another stakeholder is the local community.  The community might wish to benefit not only from the students graduated by the department, but also by the research performed by the department, or through consulting relationships with faculty, or joint projects. One way to gain insight into the community impact of a department is through periodic surveys of community members who have the potential to benefit from the department. Because this is a relatively costly and time-consuming endeavor, it might occur only every two years. 
 
