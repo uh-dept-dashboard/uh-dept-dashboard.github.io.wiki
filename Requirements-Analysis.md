@@ -32,7 +32,7 @@ The above measures are not sufficient to answer a simple but important question:
 
 Quality is problematic to define, let alone measure. Upon analysis of the reviews, it appears to me that the most straightforward and practical way to gain insight into many of the "quality" issues raised by units is through periodic assessment of impacted stakeholder groups. 
 
-**Department-wide Course Evaluation Questions.** Several reviews indicate goals regarding the curriculum that could be assessed through the incorporation of department-wide questions into the end-of-semester course evaluation process.  For example, "As a professional student, I found this course attractive and compatible with my work life" (SPAS). 
+**Department-wide Course Evaluation Questions.** Several reviews indicate goals regarding the curriculum that could be assessed through the incorporation of department-wide questions into the end-of-semester course evaluation process.  For example, "As a professional student, I found this course attractive and compatible with my work life" (SPAS), "This course provided opportunities for me to improve my software development skills" (ICS). 
 
 **Student Exit Questionnaire.** The institution of a standard exit questionnaire for graduating students can provide answers to several questions found important in reviews.  For example: "Are you going on to a post-doc?" (Nursing), and "Did you take part in an internship during your degree program?" (Social Sciences, ICS).
 
