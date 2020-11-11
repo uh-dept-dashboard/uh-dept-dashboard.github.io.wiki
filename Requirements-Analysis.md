@@ -24,6 +24,8 @@ This section presents several measures that appear in multiple review documents 
 
 **Graduate Student Support.** Many of the reviews indicate the importance of maintaining or increasing graduate student support, either through intramural funding or through extramural funding. So, an important measure is one that tracks the total number of graduate FTEs supported per AY, as well as whether the source of that support was intramural or extramural. SOEST extended that to the numbers of Post-Docs, and to the livability of their compensation package. 
 
+**Ranking.** A few reviews discussed their ranking by third parties (US News and World Report, World University Rankings). This indicates that ranking can be a useful measure to track for certain academic units.
+
 **"Normalizing" the measures via FTE.** For many of these measures, a natural extension is to create a derived measure which normalizes a base measure with respect to faculty FTE.  For example, SSH per FTE, Extramural funding per FTE, and Supported grad students per FTE.  This provides a *partial* measure of faculty productivity with respect to the base measure. It's partial because it, by itself, does not indicate whether changes in the derived measure are good or bad.  For example, whether a change in SSH/FTE is positive or negative depends upon its impact on the quality of education. That said, a change in the normalized measure is useful, because it indicates that something is going on and worthy of further investigation.
 
 ## Measures of "quality"
