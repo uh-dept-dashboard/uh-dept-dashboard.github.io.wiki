@@ -44,3 +44,9 @@ The example assessment questions are designed to be answered on a five point sca
 
 Finally, it is very important to note that quality must be measured in order to provide a counterbalance to the various measures of "performance" described in the previous section. For example, focusing only on improved "performance" could lead a unit to increase SSH per faculty member to levels that make a severe negative impact on the student experience. If the dashboard attempts to measure "performance", it must also attempt to measure "quality" in order to prevent these forms of measurement dysfunction.
 
+## Teaching, research, and service
+
+The canonical responsibilities of a faculty member, and by extension an academic unit, are teaching, research and service. The above measures seem to adequately cover the "health", "performance", and "quality" of teaching.  The "health" and "performance" of research appear to be covered through measures of publications, extramural funding, and graduate student exit interviews (which can assess the ability of the graduate program to prepare students for research careers).  
+
+It is interesting to note that in the context of these reviews, "service" is entirely defined in terms of impact on the local community.  No review considered (for example) "membership on conference program committees" to be an important indicator or matter in need of support or improvement. At present, assessment of service appears to be appropriate only in terms of a biennial survey of community stakeholders. 
+
