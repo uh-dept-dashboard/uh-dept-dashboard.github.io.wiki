@@ -6,7 +6,7 @@ The following sections describe findings from each of the seven reviews.
 
 ## Measures of "health" and "performance"
 
-This section presents measures that appear in multiple review documents.  They appear to provide a rough indication of department "health". Much like a medical thermometer, a "normal" reading for any of the following measures does not guarantee the absence of problems, and an "abnormal" reading does not provide insight into the underlying causal factors.  That said, just like a temperature reading, the following measures are relatively easy to collect and, in combination with other information, can be combined together to provide useful insight.
+This section presents measures that appear in multiple review documents.  Several of them appear to provide a rough indication of department "health". Much like a medical thermometer, a "normal" reading for any of the following measures does not guarantee the absence of problems, and an "abnormal" reading does not provide insight into the underlying causal factors.  That said, just like a temperature reading, the following measures are relatively easy to collect and, in combination with other information, can be combined together to provide useful insight.  Others provide some insight into department "performance".
 
 **Student Semester Hours (SSH).** The total SSH delivered each AY by an academic unit is one key measure of the "reach" of a program to UH students.  Units strive to keep SSH level or to increase it.  Decreasing SSH is not seen as a positive trend. SSH categories include undergraduate and graduate.
 
@@ -28,9 +28,9 @@ This section presents measures that appear in multiple review documents.  They a
 
 ## Measures of "quality"
 
-The above measure are not sufficient to answer a simple but important question: "Is the department doing a good job?" Obviously, what constitutes a "good job" is defined differently by different departments. In addition, different departments confront different barriers to achieving what they consider to be a good job.
+The above measure are not sufficient to answer a simple but important question: "Is the department doing a good job?" Obviously, what constitutes a "good job" is defined differently by different departments. In addition, different departments confront different barriers to achieving what they consider to be a good job. But all of the reviews indicate that departments have goals beyond "health" and "performance": they want to (at least) maintain if not improve the "quality" of their research, education, and/or service to the community.
 
-Several reviews indicated program goals that could be assessed via surveys given either as part of the course evaluation process, or as part of an "Exit Interview" with graduating seniors or graduate students. 
+Quality is problematic to define, let alone measure. Upon analysis of the reviews, it appears to me that the most straightforward and practical way to gain insight into many of the "quality" issues raised by departments is through periodic assessment questionnaires to the impacted stakeholder groups. 
 
 **Department-wide Course Evaluation Questions.** Several reviews indicated goals regarding the curriculum that could be assessed through the incorporation of department-wide questions into the end-of-semester course evaluation process.  For example, "As a professional student, I found this course attractive and compatible with my work life" (SPAS). 
 
