@@ -10,6 +10,8 @@ Implementing the dashboard as a static site at GitHub will limit its functionali
 
 *3. Departments can extend their dashboard's capabilities.* The dashboard will have a modular, "tool chain" design.  This is intended to make it as easy as possible for departments to implement ways to collect, analyze, and display the data most suited to their goals. Tool chains developed for one department can be shared with other departments without requiring them to share their data.
 
+*4. Data is not "locked in" to the dashboard.*. The dashboard will allow users to download the data in .csv format. This means that faculty or departments are not limited to the visualizations provided by the dashboard if they want to explore the dataset in new ways.
+
 ## Instantiating a new dashboard
 
 How do we intend to achieve these design goals? Our current idea is to implement the dashboard as a GitHub repo that can be cloned by the "Dashboard Administrator" for a department. To stand up a new dashboard, the Dashboard Administrator can:
