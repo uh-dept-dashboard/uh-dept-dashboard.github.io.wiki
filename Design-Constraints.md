@@ -1,6 +1,6 @@
 ## Design Goals
 
-We want UH Department Dashboards to satisfy the following three top-level design goals:
+We want UH Department Dashboards to satisfy the following top-level design goals:
 
 *1. Departments can implement a dashboard with no monetary cost and no system administration overhead.* Dashboards should incur no hosting costs and no ongoing system adminstration overhead (i.e. database management, operating system upgrades, etc.) We propose to accomplish this by implementing the dashboard as a "static site" hosted by GitHub.  This implies: (1) the dashboard can be hosted without cost to UH; (2) there is no back-end application server or database to maintain; and (3) OS-level security issues are minimized. 
 
