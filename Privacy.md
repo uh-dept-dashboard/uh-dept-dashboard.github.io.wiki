@@ -12,7 +12,7 @@ There are many other situations just like this, where the dashboard can provide 
 
 The University of Hawaii has data governance policies and procedures which are available at [https://www.hawaii.edu/infosec/infosecprogram/](https://www.hawaii.edu/infosec/infosecprogram/). We believe it is possible for departments to designate a faculty member or staff person as a "Dashboard Administrator", who completes all necessary training and puts in place the necessary safeguards to maintain privacy while manipulating data containing student PII.
 
-## Privacy of faculty information
+## Faculty data and privacy
 
 Evaluation of faculty during the pre-tenure, tenure, and post-tenure years all involves collection of data concerning research, teaching, and service.  A department dashboard can simplify this process both for the faculty member and those responsible for evaluating by making certain forms of data easily available. The dashboard can provide pages for individual faculty members summarizing their research, teaching (and if available) service activities, with mechanisms to easily export this data in a standard format (such as LaTeX) for inclusion in dossiers.
 
