@@ -1,3 +1,5 @@
+## Student Data and Privacy
+
 Privacy, particularly of student information, is critical to the viability of the Department Dashboard. 
 
 At the same time, it must be recognized that many important and useful analyses require "temporary" access to data with PII. In other words, while the analysis appearing in the dashboard (and the data available in the dashboard) does not contain PII, the creation of that data required access to PII.
@@ -9,3 +11,9 @@ What's important to note is that while the published analysis in this example co
 There are many other situations just like this, where the dashboard can provide useful, actionable analyses to departments without any PII, but the creation of the analysis requires temporary access to data with PII. 
 
 The University of Hawaii has data governance policies and procedures which are available at [https://www.hawaii.edu/infosec/infosecprogram/](https://www.hawaii.edu/infosec/infosecprogram/). We believe it is possible for departments to designate a faculty member or staff person as a "Dashboard Administrator", who completes all necessary training and puts in place the necessary safeguards to maintain privacy while manipulating data containing student PII.
+
+## Privacy of faculty information
+
+Evaluation of faculty during the pre-tenure, tenure, and post-tenure years all involves collection of data concerning research, teaching, and service.  A department dashboard can simplify this process both for the faculty member and those responsible for evaluating by making certain forms of data easily available. The dashboard can provide pages for individual faculty members summarizing their research, teaching (and if available) service activities, with mechanisms to easily export this data in a standard format (such as LaTeX) for inclusion in dossiers.
+
+However, care must be taken as certain forms of data (such as teaching evaluation comments from students) might not be appropriate for public distribution.  One way of protecting faculty data is to generate a long, random string as part of the URL path, and regenerate a new one each time the site is generated. This means that the path to a faculty member's URL cannot, as a practical matter, be guessed or determined through brute force attacks, and that if the URL is inadvertently shared, it can be easily changed to prevent future access.
