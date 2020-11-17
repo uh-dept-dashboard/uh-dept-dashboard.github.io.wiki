@@ -1,6 +1,6 @@
 ## Motivation
 
-A key "performance measure" for many academic units is the number of graduates for an academic year.
+A key measure of "health" for many academic units is the number of graduates for an academic year. Low or falling numbers of graduates indicate either a decrease in student interest in the program, or perhaps insufficient faculty resources to deliver the program despite student demand.
 
 ## Rollup
 
