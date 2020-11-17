@@ -6,35 +6,29 @@ In addition to pages oriented around the academic unit as a whole, the dashboard
 
 ## Widget Overview
 
-### Department-level metrics
+The [Requirements Analysis page](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Requirements-Analysis) provides details on how various measures were discovered to be of potential utility to an academic unit. The following section provides a listing of these and other measures. 
 
-The following widgets provide a sense for the "state" of the Department that cannot be broken down to individual faculty member data. 
+### Measures of "health" and "performance"
 
+  * SSH
+  * Faculty FTE
+  * Extramural Funding
+  * Graduates
   * [Retention](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Widget:-Retention)
+  * Diversity
+  * Scholarly publications (including citations, h-index)
+  * Patents
+  * [Graduate Student Support](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Widget:-Graduate-Student-Support)
   * [Graduation Rate](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Widget:-Graduation-Rate)
   * [Ranking](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Widget:-Ranking)
   * [Time to Degree](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Widget:-Time-To-Degree)
-  * [Graduate Student Support](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Widget:-Graduate-Student-Support)
-  * Enrollment
+  * Enrollment and admissions
 
-## Teaching
+## Measures of "quality"
 
-Widgets associated with teaching are intended to provide insight into the educational experience of undergraduates and graduate students. These metrics should provide "baselines" as well as identify outliers in order to support interventions when appropriate.
-
-  * CourseEvalResponse
+  * Department-wide Course Evaluation Questions
+  * Student exit questionnaire
+  * Biennial Community Surveys
   * Mentorship
   * Internships
-
-## Research
-
-  * Grants (Proposed and Awarded)
-  * Expenditures
-  * Publications
-  * GradAdmissions
-  * Citations (and h-index)
-  * Patents
-  * IndustrialCollaborations
-
-## Service
-
-  * Service
+  * Community collaborations
