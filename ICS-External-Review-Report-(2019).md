@@ -2,7 +2,9 @@ The [2019 External Review of Information and Computer Science](https://manoa.haw
 
 *On peer institutions:*
 
-The external review report included: "In an attempt to quantify [ICS performance as a department], we compared the data we were provided for ICS with the data reported in the [Computing Research Association’s 2018 Taulbee Survey](https://cra.org/resources/taulbee-survey/) for 29 Computer Science programs at public universities with 15-25 faculty. (Note that many of these programs are not at R1 universities such as UH Mānoa, where one would expect a higher level of performance.)"
+The external review report included: 
+
+> In an attempt to quantify [ICS performance as a department], we compared the data we were provided for ICS with the data reported in the [Computing Research Association’s 2018 Taulbee Survey](https://cra.org/resources/taulbee-survey/) for 29 Computer Science programs at public universities with 15-25 faculty. (Note that many of these programs are not at R1 universities such as UH Mānoa, where one would expect a higher level of performance.)"
 
 This provides one approach to defining "peer institutions" for dashboard visualizations that require them.
 
@@ -10,10 +12,10 @@ This provides one approach to defining "peer institutions" for dashboard visuali
 
 The external review report included the following bullet points:
 
-  * "The number of Bachelors degrees granted annually per tenure-track faculty member in ICS (including the BS in CS and the BA in ICS) is 72% of the median of these other programs. 
-  * Annual Masters degrees granted per tenure-track faculty member (including the MS in CS but not the MLISc) are only 1/3 of the median. 
-  * Annual PhD degrees granted per tenure-track faculty member (including the PhD in CS and an appropriate proportion of the PhD in C&IS) also are roughly 1/3 of the median. 
-  * Annual research expenditures per faculty member are 84% of the median, but this is largely due to only 3 faculty members. Half of the ICS faculty has not had any external research support in the past 5 years, and several others have had non-zero but very small levels of external support."
+>  * "The number of Bachelors degrees granted annually per tenure-track faculty member in ICS (including the BS in CS and the BA in ICS) is 72% of the median of these other programs. 
+>  * Annual Masters degrees granted per tenure-track faculty member (including the MS in CS but not the MLISc) are only 1/3 of the median. 
+>  * Annual PhD degrees granted per tenure-track faculty member (including the PhD in CS and an appropriate proportion of the PhD in C&IS) also are roughly 1/3 of the median. 
+>  * Annual research expenditures per faculty member are 84% of the median, but this is largely due to only 3 faculty members. Half of the ICS faculty has not had any external research support in the past 5 years, and several others have had non-zero but very small levels of external support.
 
 The above comments indicate measures (such as "B.S. degrees granted annually") as well as ways to normalize the values for comparison to peer institutions (such as "per tenure-track faculty member").  
 
