@@ -1,6 +1,6 @@
 The [2019 External Review of Information and Computer Science](https://manoa.hawaii.edu/ovcaa/wp-content/uploads/2020/09/Computing-Review-Team-Report.pdf) reveals a number of potential measures, visualizations, and applications for helping a department to improve through a dashboard:
 
-*On peer institutions:*
+## On peer institutions
 
 The external review report included: 
 
@@ -8,7 +8,7 @@ The external review report included:
 
 This provides one approach to defining "peer institutions" for dashboard visualizations that require them.
 
-*On useful measures to track in a dashboard:* 
+## On useful measures to track in a dashboard
 
 The external review report included the following bullet points:
 
@@ -21,7 +21,7 @@ The above comments indicate measures (such as "B.S. degrees granted annually") a
 
 ICS currently falls below the median for all of these measures.  A dashboard could recalculate these measures each year to see if changes in the department are producing positive movement. 
 
-*On student preparation:*
+## On student preparation
 
 The external review report included: 
 
@@ -33,7 +33,7 @@ This comment suggests at least the following measures:
 
   * A yearly or bi-annual survey of employers and members of the university community that includes a question such as, "Do you feel recent ICS graduates are prepared to practice?"  This would provide insight about the net effect of the ICS curriculum on professional preparation.
 
-*On community engagement:*
+## On community engagement
 
 The external review report included: 
 
@@ -41,13 +41,13 @@ The external review report included:
 
 This suggests another question for a yearly or bi-annual survey of employers and members of the university community: "Do you feel that you have sufficient engagement with the ICS Department?"
 
-*On graduate students:*
+## On graduate students
 
 The external review report included: 
 
 > At the graduate level, students feel they have few advisors to choose from. Because of the low level of research funding, new PhD students are supported as Graduate Teaching Assistants (GTAs), so don’t have the opportunity to get involved in research early, delaying their maturity as researchers. GTAs feel that they are over-worked, leaving them little time for more creative/constructive activities.
 
-*On the computation of attrition:*
+## On the computation of attrition
 
 The external review report included: 
 
@@ -59,7 +59,7 @@ The external review report included:
 
 This provides an interesting way to compute and visualize attrition for display in the dashboard.  Tracking attrition over time provides a way for the department to see if interventions are working.
 
-*On the need for accurate data:*
+## On the need for accurate data
 
 The external review report included: 
 
@@ -67,16 +67,16 @@ The external review report included:
 
 Hopefully, a dashboard can address this problem.
 
-*Their recommendations:*
+## Their recommendations
 
 The external review report included the following recommendations:
 
 >  1. "Increase the number of Computer Science graduates from UH Mānoa. 
-  2. Increase the employability of UH Mānoa Computer Science graduates, with emphasis on
+>  2. Increase the employability of UH Mānoa Computer Science graduates, with emphasis on
 local private sector and public sector employers. 
-  3. Increase interdisciplinary research collaboration by Computer Science faculty.
-  4. Increase engagement with external public sector and private sector entities.
-  5. Increase the faculty productivity in terms of PhD production, research expenditures, etc.
-  6. Increase entrepreneurial activities of CS faculty and students."
+>  3. Increase interdisciplinary research collaboration by Computer Science faculty.
+>  4. Increase engagement with external public sector and private sector entities.
+>  5. Increase the faculty productivity in terms of PhD production, research expenditures, etc.
+>  6. Increase entrepreneurial activities of CS faculty and students."
 
 Each of these appears amenable to measurement and tracking in a department dashboard.  And their presence in a dashboard would provide concrete evidence regarding the impact of changes made by ICS in response to the external review report.
