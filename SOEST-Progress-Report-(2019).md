@@ -51,4 +51,4 @@ The one year review states:
 
 > The Department of Oceanography believes the SOEST budget and budget policies should all be available online in one accessible place to assure transparency.
 
-Dashboard!
+A dashboard could be part of the way that the desired transparency could be achieved.
