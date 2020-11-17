@@ -26,4 +26,4 @@ Graduation rates can be normalized by the number of faculty FTE.  This baseline 
 >  * Annual Masters degrees granted per tenure-track faculty member (including the MS in CS but not the MLISc) are only 1/3 of the median.
 >  * Annual PhD degrees granted per tenure-track faculty member (including the PhD in CS and an appropriate proportion of the PhD in C&IS) also are roughly 1/3 of the median.
 
-> To do these comparisons, the external review committee "compared the data we were provided for ICS with the data reported in the Computing Research Association’s 2018 Taulbee Survey for 29 Computer Science programs at public universities with 15-25 faculty. (Note that many of these programs are not at R1 universities such as UH Mānoa, where one would expect a higher level of performance.)"
+> To do these comparisons, the external review committee "compared the data we were provided for ICS with the data reported in the Computing Research Association’s 2018 Taulbee Survey for 29 Computer Science programs at public universities with 15-25 faculty."
