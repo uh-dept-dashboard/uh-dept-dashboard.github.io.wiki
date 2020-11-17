@@ -1,6 +1,6 @@
 ## Motivation
 
-In STEM disciplines, retention is a problem. Many students who start the degree program do not finish, and retention is a more significant issue for women and underrepresented groups. 
+In STEM disciplines, retention is a problem. Many students who start a STEM degree program do not finish, and retention is a more significant issue for women and underrepresented groups. 
 
 ## Rollup
 
