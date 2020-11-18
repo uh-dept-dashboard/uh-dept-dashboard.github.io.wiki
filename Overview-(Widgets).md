@@ -15,9 +15,7 @@ The [Requirements Analysis page](https://github.com/uh-dept-dashboard/uh-dept-da
   * [SSH](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Widget:-SSH)
   * [Faculty FTE](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Widget:-Faculty-FTE)
   * [Extramural Funding](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Widget:-Extramural-Funding)
-  * Graduates
   * [Retention](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Widget:-Retention)
-  * Diversity
   * Scholarly publications (including citations, h-index)
   * Patents
   * [Graduate Student Support](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Widget:-Graduate-Student-Support)
