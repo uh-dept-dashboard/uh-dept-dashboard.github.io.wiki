@@ -17,6 +17,7 @@ Widgets
   * [Faculty FTE](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Widget:-Faculty-FTE)
   * [Extramural Funding](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Widget:-Extramural-Funding)
   * [Retention](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Widget:-Retention)
+  * [Publications](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Widget:-Publications)
   * [Graduation Rate](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Widget:-Graduation-Rate)
   * [Ranking](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Widget:-Ranking)
   * [Time to Degree](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Widget:-Time-To-Degree)
