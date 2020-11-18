@@ -14,6 +14,7 @@ Introduction
 Widgets
   * [Overview](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Overview-(Widgets))
   * [SSH](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Widget:-SSH)
+  * [Faculty FTE](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Widget:-Faculty-FTE)
   * [Retention](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Widget:-Retention)
   * [Graduation Rate](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Widget:-Graduation-Rate)
   * [Ranking](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Widget:-Ranking)
