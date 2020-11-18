@@ -1,6 +1,6 @@
 ## Motivation
 
-An academic unit's ranking can be important for attracting undergraduates, graduate students, and faculty.  There are a variety of mechanisms for assessing reputation.  The much maligned US News and World Report rankings are nevertheless the go-to guide for parents and high school students, and so a unit's ranking there will have a significant impact on whether students decide to attend UH or go to a mainland school.
+An academic unit's ranking can be important for attracting undergraduates, graduate students, and faculty.  There are a variety of mechanisms for assessing reputation and/or ranking.  The much maligned US News and World Report rankings are nevertheless the go-to guide for parents and high school students, and so a unit's ranking there will have a significant impact on whether students decide to attend UH or go to a mainland school.
 
 ## Rollup
 
