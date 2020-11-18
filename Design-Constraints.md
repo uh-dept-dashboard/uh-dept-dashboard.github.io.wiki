@@ -14,25 +14,27 @@ Implementing the dashboard as a static site at GitHub imposes constraints on wha
 
 ## Instantiating a new dashboard
 
-The dashboard is implemented as a GitHub repo that can be cloned by the "Dashboard Administrator" for an academic unit. To stand up a new dashboard, the Dashboard Administrator can:
+Following this implementation approach, the dashboard would be implemented as a GitHub repo that can be cloned by a "Dashboard Administrator" for an academic unit. To stand up a new dashboard, the Dashboard Administrator would:
 
   1. Clone the base uh-dept-dashboard repo from GitHub. Let's say a dashboard is being created for the ICS Department. Then, the dashboard administrator might clone uh-dept-dashboard into a repo called ics-dept-dashboard.
 
   2. Edit a set of configuration files that specify the widgets in the dashboard, the faculty, and the keys to be used to access unlisted pages. 
 
-  3. Run "download" scripts to download department-related data from various place (Banner, CES, DBLP and/or Google Scholar, MyGrants, UHF). The data obtained from these download scripts is "Temporary data": it is not stored in GitHub, and it may potentially contain PII about students. (Thus, the Department Administrator must be certified to manipulate this data and must adhere to UH regulations regarding its management).
+  3. Run "download" scripts to download department-related data from various place (Banner, CES, DBLP and/or Google Scholar, MyGrants, UHF). The data obtained from these download scripts is "ephemeral": it is not stored in GitHub, and it may potentially contain PII about students. Thus, the Dashboard Administrator must have completed training and be authorized to manipulate PII data and protect it in an appropriate manner.
 
-  4. Run "widget data" scripts that take the downloaded data and extract the information required for one or more widgets. This "Widget data" contains no PII, is FERPA compliant, and can be stored in an external service like GitHub.
+  4. Run "widget data" scripts that takes the ephemeral data and extracts the information required for one or more widgets. The resulting "widget data" is public, contains no PII, is FERPA compliant, and can be stored in an external service like GitHub.
 
-  5. Configure "public" and "unlisted" pages. Each dashboard has a public landing page with widgets that the academic unit chooses to make available to anyone with the top-level URL to the dashboard.  In addition to the public landing page, the dashboard contains a set of "unlisted" pages. The pages are not password-protected, but they are "hidden" by including a long difficult-to-guess string of characters in the URL.  This is the same way Google, YouTube, and other sites provide "unlisted" pages. Note that you cannot guarantee that "unlisted" pages will not be publicly revealed if the URL gets circulated, much the same way that you cannot guarantee that a password-protected page will not be revealed if the username and password is not circulated. This is one reason why the dashboard cannot contain any PII about students. Unlisted pages can be useful to restrict access to pages that show, for example, aggregate metrics about course evaluation data and their trends over time in the department. This is data that is useful to faculty members within the department.
+  5. Configure "public" and "unlisted" pages. Each dashboard has a public landing page with widgets that the academic unit is comfortable revealing to anyone with the top-level URL to the dashboard.  In addition to the landing page with top-level widgets, users can access a variety of public "drilldowns" which provide more specialized visualizations.
 
-  5. Commit the dashboard to GitHub. It will now be available at a URL such as http://ics-dept-dashboard.github.io. This page displays the "public" widgets.  To access the "unlisted" pages, the user will need to know a URL that is not easily guessable, such as http://ics-dept-dashboard.github.io/thUH6Err896mMm2eq5/.
+In addition to these public pages, the dashboard can optionally contain a set of "unlisted" pages that provide faculty-specific data and visualizations. Unlisted pages are not password-protected, but they are "hidden" by including a long difficult-to-guess string of characters in the URL.  This is the same way Google, YouTube, and other sites provide "unlisted" pages. Note that you cannot guarantee that "unlisted" pages will not be publicly revealed if the URL gets circulated, much the same way that you cannot guarantee that a password-protected page will not be revealed if the username and password is not circulated. These pages make it easy for faculty to extract data specific to their teaching, research, and service for inclusion in various reports and dossiers.
+
+  5. Commit the dashboard to GitHub. It will now be available at a URL such as http://ics-dept-dashboard.github.io. 
 
 ## Extending a dashboard with new functionality
 
 In order to extend the dashboard, the Dashboard Administrator can:
 
-  1. Write a new "download" script to download additional "temporary" data, if the data is not already available.
+  1. Write a new "download" script to download additional ephemeral data, if the data is not already available via other scripts.
 
   2. Write a new "widget data" script to produce the data needed for the widget.
 
