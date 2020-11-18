@@ -27,7 +27,7 @@ The [Requirements Analysis page](https://github.com/uh-dept-dashboard/uh-dept-da
 
   * [Course Evaluation Response](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Widget:-Course-Evaluation-Response)
   * [Exit Survey Response](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Widget:-Exit-Survey-Response)
-  * Biennial Community Surveys
+  * [Stakeholder Survey Response](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Widget:-Stakeholder-Survey-Response)
   * Mentorship
   * Internships
   * Community collaborations
