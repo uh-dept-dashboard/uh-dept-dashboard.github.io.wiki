@@ -14,7 +14,7 @@ This section presents several measures that appear in multiple review documents 
 
 **Extramural Funding.** All units attach importance to extramural funding per AY, though some units appear to focus on improving the number of proposals submitted as opposed to the actual amount of extramural funding received in a given year. This indicates that the dashboard should provide a few different measures related to extramural funding: the number of proposals submitted, the dollar value of proposals submitted, as well as the total number and dollar value of proposals funded.
 
-**Graduates.** Most units view the number of graduates per AY, at both undergraduate and graduate levels, as a key measure of its impact.
+**Graduation rate.** Most units view the number of graduates per AY, at both undergraduate and graduate levels, as a key measure of its impact.
 
 **Retention.**  Several units view retention as an important issue. Retention is the percentage of students beginning an academic program who go on to complete it.  A low retention rate could be due to any number of factors, but in general, a low retention rate indicates an opportunity to improve the degree program in some manner.
 
