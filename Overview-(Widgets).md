@@ -12,7 +12,7 @@ The [Requirements Analysis page](https://github.com/uh-dept-dashboard/uh-dept-da
 
 ### Measures of "health" and "performance"
 
-  * SSH
+  * [SSH](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Widget:-SSH)
   * Faculty FTE
   * Extramural Funding
   * Graduates
