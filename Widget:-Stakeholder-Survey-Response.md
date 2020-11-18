@@ -6,6 +6,8 @@ Example survey questions could include:
 
   * "I am satisfied with the quality of graduates from (academic unit)", 
   * "I have ample opportunities to collaborate with faculty from (academic unit)."
+  * "I am satisfied with the student interns from (academic unit)"
+  * "I have opportunities to mentor students from (academic unit)"
 
 ## Rollup
 
