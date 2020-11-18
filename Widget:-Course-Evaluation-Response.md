@@ -21,6 +21,3 @@ Since responses are anonymous, we cannot break down by demographic.
 ## Baseline
 
 No known baselines.
-
-
-A breakdown of the 
