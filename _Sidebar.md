@@ -18,7 +18,9 @@ Widgets
   * [Extramural Funding](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Widget:-Extramural-Funding)
   * [Retention](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Widget:-Retention)
   * [Publications](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Widget:-Publications)
+  * [Graduate Student Support](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Widget:-Graduate-Student-Support)
   * [Graduation Rate](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Widget:-Graduation-Rate)
   * [Ranking](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Widget:-Ranking)
   * [Time to Degree](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Widget:-Time-To-Degree)
-  * [Graduate Student Support](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Widget:-Graduate-Student-Support)
+  * [Admissions](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Widget:-Admissions)
+  
