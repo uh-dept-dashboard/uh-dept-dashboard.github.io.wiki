@@ -1,7 +1,17 @@
-All (undergraduate) degree programs at the University of Hawaii are designed to be completed in eight semesters. The Time To Degree widget provides data on how long students actually take to complete the degree. Ideally, most students who complete the degree program should complete it in eight semesters.
+## Motivation 
 
-This metric is computed for a given semester by determining the entry semester for each student graduating in that semester. The entry semester is typically determined by finding the semester in which the student first took an introductory class in the degree program. 
+All undergraduate degree programs at the University of Hawaii are designed to be completed in eight semesters. Graduate programs can vary, but there is a cap of seven years. This measure provides an indication of the "efficiency" of the program from a student perspective.
 
-Time to Degree can be visualized by a box and whiskers plot, which visualizes both the average and variability. 
+Time To Degree (TTD) is computed for a given academic year by determining the entry semester for each student graduating in that academic year. The entry semester is typically determined by finding the semester in which the student first took an introductory class in the degree program. 
 
-Time to Degree can be rolled up into academic years, and then a sequence of box and whiskers plots can show how time to degree is changing over time. Increase in time to degree over time is a danger signal.
+## Rollup
+
+A useful way to visualize Time to Degree for a single academic year is with a box and whiskers plot, which provides information about both central tendency and variability. 
+
+## Drilldown: by demographic
+
+A drilldown can provide TTD values broken out by women and/or underrepresented groups to see if there appear to be significant differences. 
+
+## Baseline
+
+When available, national measures or peer institution measures of time-to-degree for the given academic unit can provide a meaningful point of comparison.
