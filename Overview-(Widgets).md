@@ -21,7 +21,7 @@ The [Requirements Analysis page](https://github.com/uh-dept-dashboard/uh-dept-da
   * [Graduation Rate](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Widget:-Graduation-Rate)
   * [Ranking](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Widget:-Ranking)
   * [Time to Degree](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Widget:-Time-To-Degree)
-  * Admissions
+  * [Admissions](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Widget:-Admissions)
 
 ## Measures of "quality"
 
