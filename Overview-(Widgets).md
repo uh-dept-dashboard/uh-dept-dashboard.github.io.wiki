@@ -26,7 +26,7 @@ The [Requirements Analysis page](https://github.com/uh-dept-dashboard/uh-dept-da
 ## Measures of "quality"
 
   * [Course Evaluation Response](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Widget:-Course-Evaluation-Response)
-  * Student exit questionnaire
+  * [Exit Survey Response](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Widget:-Exit-Survey-Response)
   * Biennial Community Surveys
   * Mentorship
   * Internships
