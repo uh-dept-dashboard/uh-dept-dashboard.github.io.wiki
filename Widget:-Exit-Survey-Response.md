@@ -8,6 +8,10 @@ Administering an exit survey to students close to their graduation date can prov
   * [University of Texas School of Public Health Exit Survey](https://sph.uth.edu/content/uploads/2010/05/FINAL-2010-2011-Student-Exit-Survey-09-20-12.pdf)
   * [University of Northern Colorado Graduate Student Exit Survey](https://www.unco.edu/graduate-school/pdf/student-surveys/Exit-Summary-2012-2013.pdf)
 
+Here is a particularly interesting exit survey question from Western Washington University:
+
+![](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/raw/main/images/western-washington-exit-survey-question.png)
+
 ## Rollup
 
 Assuming the questions are on a five point scale from strongly agree to strongly disagree, then the rollup is the average value of responses to a single question.
