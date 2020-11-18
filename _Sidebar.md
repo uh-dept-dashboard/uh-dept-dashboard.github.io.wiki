@@ -23,4 +23,5 @@ Widgets
   * [Ranking](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Widget:-Ranking)
   * [Time to Degree](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Widget:-Time-To-Degree)
   * [Admissions](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Widget:-Admissions)
+  * [Course Evaluation Response](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Widget:-Course-Evaluation-Response)
   
