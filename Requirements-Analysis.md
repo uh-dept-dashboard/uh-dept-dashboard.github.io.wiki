@@ -26,8 +26,6 @@ This section presents several measures that appear in multiple review documents 
 
 **Ranking.** A few reviews discussed their ranking by third parties (US News and World Report, World University Rankings). This indicates that ranking can be a useful measure to track for certain academic units.
 
-**"Normalizing" the measures via FTE.** For many of these measures, a natural extension is to create a derived measure which normalizes a base measure with respect to faculty FTE.  For example, SSH per FTE, Extramural funding per FTE, and Supported grad students per FTE.  This provides a *partial* measure of faculty productivity with respect to the base measure. It's partial because it, by itself, does not indicate whether changes in the derived measure are good or bad.  For example, whether a change in SSH/FTE is positive or negative depends upon its impact on the quality of education. That said, a change in the normalized measure is useful, because it indicates that something is going on and worthy of further investigation.
-
 ## Measures of "quality"
 
 The above measures are not sufficient to answer a simple but important question: "Is the academic unit doing a good job?" Obviously, what constitutes a "good job" is defined differently by different units. In addition, different units confront different barriers to achieving what they consider to be a good job. But all of the reviews indicate that units have goals beyond "health" and "performance": they want to (at least) maintain if not improve the "quality" of their research, education, and/or service to the community. 
