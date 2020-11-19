@@ -27,4 +27,5 @@ Widgets
   * [Exit Survey Response](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Widget:-Exit-Survey-Response)
   * [Stakeholder Survey Response](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Widget:-Stakeholder-Survey-Response)
   * [Internship](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Widget:-Internship)
+  * [Undergraduate Research Experience](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Widget:-Undergrad-Research-Experience)
   
