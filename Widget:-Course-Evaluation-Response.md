@@ -18,6 +18,10 @@ A breakdown by course.
 
 Since responses are anonymous, we cannot break down by demographic.
 
+## Drilldown: by faculty member
+
+A breakdown of responses, aggregated across all of the course taught by a specific faculty member in a given academic year.
+
 ## Baseline
 
 No known baselines.
