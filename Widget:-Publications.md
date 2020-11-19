@@ -14,6 +14,10 @@ The academic unit can establish classifications such as "Tier 1" and "Tier 2" jo
 
 The impact of a publication can be measured by the number of citations, the h-index, the number of downloads, etc. It is important to note that impact measures will delay the actual publication by a significant number of years. 
 
+## Drilldown: by Faculty member
+
+A breakdown of publications on a per-faculty member basis.
+
 ## Baseline
 
 The number of publications per faculty FTE can be useful if comparison with other peer institutions is desired.
