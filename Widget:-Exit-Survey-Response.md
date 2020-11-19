@@ -14,6 +14,8 @@ Here is a particularly interesting exit survey question from Western Washington 
 
 ![](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/raw/main/images/western-washington-exit-survey-question.png)
 
+Note that the UHM ICS Department has recently signed up to participate in the [CRA Data Buddies Project](https://cra.org/cerp/data-buddies/). This project will hopefully yield useful data that can supplement exit survey data.
+
 ## Rollup
 
 Assuming the questions are on a five point scale from strongly agree to strongly disagree, then the rollup is the average value of responses to a single question.
