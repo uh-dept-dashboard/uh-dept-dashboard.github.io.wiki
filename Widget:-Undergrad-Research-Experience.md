@@ -16,6 +16,10 @@ Alternatively, the percentage of undergraduates who graduated in an academic yea
 
 A breakdown by gender and/or by underrepresented group.
 
+## Drilldown: by faculty member
+
+A breakdown by the number of students mentored by each faculty member.
+
 ## Baseline
 
 If available, the national percentage of undergrads participating in research in the discipline, and/or the percentage at peer institutions.
