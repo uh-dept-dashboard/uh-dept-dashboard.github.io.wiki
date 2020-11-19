@@ -2,7 +2,7 @@
 
 Privacy, particularly of student information, is critical to the viability of the Department Dashboard. 
 
-At the same time, it must be recognized that many important and useful analyses require "temporary" access to data with PII. In other words, while the analysis appearing in the dashboard (and the data available in the dashboard) does not contain PII, the creation of that data required access to PII.
+At the same time, it must be recognized that many important and useful analyses require "ephemeral" access to data with PII. In other words, while the analysis appearing in the dashboard (and the data available in the dashboard) does not contain PII, the creation of that data requires access to PII.
 
 For example, consider an analysis about "retention", where a department would like to know the percentage of women in its 100-level, 200-level, 300-level, 400-level courses, and graduates for a specific semester. This analysis can be extremely useful for determining a baseline for retention (i.e. there are 40% women in the 100-level classes, but only 15% women graduates).  Over the course of several semesters, the department can start to understand whether retention is relatively constant, its variability, whether it is trending up or down, and where to focus efforts.  For example, if there are 40% women in the 100-level classes, but only 15% women from then on, then it's probably useful to focus on the 100-level classes. On the other hand, if there's only 15% women in the 100-level classes, and all 15% graduate, then the problem is not the degree program, it's "expanding the pipeline".
 
