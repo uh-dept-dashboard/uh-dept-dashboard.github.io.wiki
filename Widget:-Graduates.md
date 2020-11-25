@@ -20,7 +20,7 @@ A breakdown of graduates by degree level: B.A., B.S., M.S., Ph.D.
 
 ## Baseline
 
-Graduation rates can be normalized by the number of faculty FTE.  This baseline can be extended through comparison to peer academic units. For example, the external review for ICS contained the following comment:
+The number of graduates per AY can be normalized by the number of faculty FTE.  This baseline can be extended through comparison to peer academic units. For example, the external review for ICS contained the following comment:
 
 >  * The number of Bachelors degrees granted annually per tenure-track faculty member in ICS (including the BS in CS and the BA in ICS) is 72% of the median of these other programs.
 >  * Annual Masters degrees granted per tenure-track faculty member (including the MS in CS but not the MLISc) are only 1/3 of the median.
