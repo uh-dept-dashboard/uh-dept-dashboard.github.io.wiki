@@ -51,6 +51,10 @@ A second example of an Initiative is "Professional Preparation". Let's say an ac
 
 ![](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/raw/main/images/professional-preparation-initiative.png)
 
+This page is available at [https://uh-dept-dashboard.github.io/professional-preparation](https://uh-dept-dashboard.github.io/professional-preparation).
+
+
+
 
 
 
