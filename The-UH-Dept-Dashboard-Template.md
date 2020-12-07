@@ -53,6 +53,11 @@ A second example of an Initiative is "Professional Preparation". Let's say an ac
 
 This page is available at [https://uh-dept-dashboard.github.io/professional-preparation](https://uh-dept-dashboard.github.io/professional-preparation).
 
+## Export Data
+
+The dashboard navbar contains a button named "Export". This button will provide the user with a copy of the dataset displayed by the dashboard. The Export button is motivated by the knowledge that the dashboard will often raise more questions than it answers, and that the built-in set of drilldowns or initiatives might not provide all of the useful perspectives.  The Export button makes it easy for faculty to download the data and play around with it in new ways.  Hopefully, if the results of these explorations are useful, a new Drilldown or Initiative can be incorporated into the Dashboard at a later time. 
+
+
 
 
 
