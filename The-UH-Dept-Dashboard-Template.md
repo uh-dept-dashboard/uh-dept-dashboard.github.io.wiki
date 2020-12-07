@@ -29,6 +29,27 @@ This drilldown shows results for a course evaluation question on a course-by-cou
 
 ## Initiatives
 
+While a "global snapshot" can be useful for identifying a suddenly changing Measure value, or perhaps a chronically bad Measure value, it has the danger of being "noisy"---just a bunch of numbers, many of which might not mean anything important to the academic unit at present. 
+
+To address this weakness in the global snapshot perspective provided by the Academic Year view, the dashboard also contains an additional set of pages under the "Initiatives" menu.  
+
+Each initiative page presents a custom set of charts that provide data regarding progress toward an initiative of interest to the academic unit.  Here are two examples to illustrate:
+
+## Diversity Initiative
+
+Let's say an academic unit has identified a lack of diversity as being an important problem to be addressed.  They could construct an Initiative page that presents a set of charts that focus on Measures that provide evidence regarding progress toward diversity:
+
+![](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/raw/main/images/diversity-initiative.png)
+
+This page is available at [https://uh-dept-dashboard.github.io/diversity](https://uh-dept-dashboard.github.io/diversity).
+
+In addition to the charts showing Measures related to the initiative, the page has an "Interventions" timeline.  This enables the academic unit to specify changes they have made to the programs or policies of the department, which are intended to eventually produce a change in the Measures being tracked. 
+
+## Professional Preparation Initiative
+
+A second example of an Initiative is "Professional Preparation". Let's say an academic unit wants to increase the readiness of its graduates to enter the high tech workforce.  This initiative page enables the unit to track its progress:
+
+![](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/raw/main/images/professional-preparation-initiative.png)
 
 
 
