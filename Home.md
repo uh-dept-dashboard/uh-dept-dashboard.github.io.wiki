@@ -1,8 +1,8 @@
 ![](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/raw/main/images/dashboard-ay-year.png)
 
-The goal of the UH Department Dashboard project is to provide a way for an academic unit to efficiently and effectively improve over time through access to up-to-date measures of teaching, research, service, and resources. The specific measures chosen for any given dashboard will be chosen bottom-up by each academic unit as being the sets of measures that are actually helpful to them in understanding and improving their unique situation.
+The goal of the UH Department Dashboard project is to provide a way for an academic unit to efficiently and effectively improve over time through access to up-to-date measures of teaching, research, service, and resources. Each academic unit can build a custom dashboard that contains the specific measures that they believe will be helpful to them in understanding and improving their unique situation.
 
-This project will develop a set of tools that an academic unit can use to create a custom static web site with analyses and visualizations. Additional tools will allow the academic unit to populate the dashboard by retrieving data from STAR, Banner, MyGrants, CES, UHF, Office of Institutional Research, and other online sites. When automated collection is not possible for data deemed important by an academic unit, then manual collection can be used.
+More specifically, this project will develop a set of tools that an academic unit can use to create a custom static web site with analyses and visualizations. Additional tools will allow the academic unit to populate the dashboard by retrieving data from STAR, Banner, MyGrants, CES, UHF, Office of Institutional Research, and other online sites. When automated collection is not possible for data deemed important by an academic unit, then manual collection can be used.
 
 The UH Department Dashboard project is motivated by the following observations:
 
