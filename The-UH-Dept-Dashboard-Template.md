@@ -19,7 +19,7 @@ The Academic Year View contains tabs for five years of data which enables the us
 
 ![](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/raw/main/images/ay-page-2.png)
 
-## Drilldowns 
+### AY View: Drilldowns 
 
 The numeric value associated with a Measure is rarely sufficient by itself to understand the underlying challenges and/or opportunities in the academic unit.  Each Measure can have any number of "Drilldowns" associated with it, which provide a detailed perspective on some aspect of the Measure.  Here is an example:
 
@@ -35,7 +35,7 @@ To address this weakness in the global snapshot perspective provided by the Acad
 
 Each initiative page presents a custom set of charts that provide data regarding progress toward an initiative of interest to the academic unit.  Here are two examples to illustrate:
 
-## Diversity Initiative
+### Initiative Example: Diversity
 
 Let's say an academic unit has identified a lack of diversity as being an important problem to be addressed.  They could construct an Initiative page that presents a set of charts that focus on Measures that provide evidence regarding progress toward diversity:
 
@@ -45,7 +45,7 @@ This page is available at [https://uh-dept-dashboard.github.io/diversity](https:
 
 In addition to the charts showing Measures related to the initiative, the page has an "Interventions" timeline.  This enables the academic unit to specify changes they have made to the programs or policies of the department, which are intended to eventually produce a change in the Measures being tracked. 
 
-## Professional Preparation Initiative
+### Initiative Example: Professional Preparation
 
 A second example of an Initiative is "Professional Preparation". Let's say an academic unit wants to increase the readiness of its graduates to enter the high tech workforce.  This initiative page enables the unit to track its progress:
 
