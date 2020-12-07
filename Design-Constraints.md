@@ -16,7 +16,7 @@ Implementing the dashboard as a static site at GitHub imposes constraints on wha
 
 Following this implementation approach, the dashboard would be implemented as a GitHub repo that can be cloned by a "Dashboard Administrator" for an academic unit. To stand up a new dashboard, the Dashboard Administrator would:
 
-  1. Clone the base uh-dept-dashboard repo from GitHub. Let's say a dashboard is being created for the ICS Department. Then, the dashboard administrator might clone uh-dept-dashboard into a repo called ics-dept-dashboard.
+  1. Clone the base uh-dept-dashboard-template repo from GitHub. Let's say a dashboard is being created for the ICS Department. Then, the dashboard administrator might clone uh-dept-dashboard-template into a repo called ics-dept-dashboard.
 
   2. Edit a set of configuration files that specify the widgets in the dashboard, the faculty, and the keys to be used to access unlisted pages. 
 
@@ -24,9 +24,9 @@ Following this implementation approach, the dashboard would be implemented as a 
 
   4. Run "widget data" scripts that takes the ephemeral data and extracts the information required for one or more widgets. The resulting "widget data" is public, contains no PII, is FERPA compliant, and can be stored in an external service like GitHub.
 
-  5. Configure "public" and "unlisted" pages. Each dashboard has a public landing page with widgets that the academic unit is comfortable revealing to anyone with the top-level URL to the dashboard.  In addition to the landing page with top-level widgets, users can access a variety of public "drilldowns" which provide more specialized visualizations.
+  5. Configure "public" pages. Each dashboard has a public landing page with widgets that the academic unit is comfortable revealing to anyone with the top-level URL to the dashboard.  In addition to the landing page with top-level widgets, users can access a variety of public "drilldowns" which provide more specialized visualizations.
 
-In addition to these public pages, the dashboard can optionally contain a set of "unlisted" pages that provide faculty-specific data and visualizations. Unlisted pages are not password-protected, but they are "hidden" by including a long difficult-to-guess string of characters in the URL.  This is the same way Google, YouTube, and other sites provide "unlisted" pages. Note that you cannot guarantee that "unlisted" pages cannot be publicly revealed since the URL could be circulated, much the same way that you cannot guarantee that a password-protected page cannot not be revealed since a username and password could be circulated. That said, these pages are useful because they make it easy for faculty to extract data specific to their teaching, research, and service for inclusion in various reports and dossiers.
+In addition to public pages, the dashboard could optionally contain a set of "unlisted" pages that provide faculty-specific data and visualizations. Unlisted pages are not password-protected, but they are "hidden" by including a long difficult-to-guess string of characters in the URL.  This is the same way Google, YouTube, and other sites provide "unlisted" pages. Note that you cannot guarantee that "unlisted" pages cannot be publicly revealed since the URL could be circulated, much the same way that you cannot guarantee that a password-protected page cannot not be revealed since a username and password could be circulated. That said, these pages are useful because they make it easy for faculty to extract data specific to their teaching, research, and service for inclusion in various reports and dossiers.
 
   5. Commit the dashboard to GitHub. It will now be available at a URL such as http://ics-dept-dashboard.github.io. 
 
