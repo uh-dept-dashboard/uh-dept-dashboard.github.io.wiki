@@ -1,5 +1,6 @@
 Introduction
   * [Overview](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki)
+  * [Walkthrough of the UH Dept Dashboard Template](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/The-UH-Dept-Dashboard-Template)
   * [Design constraints](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Design-Constraints)
   * [Privacy and PII](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Privacy)
   * [Requirements Analysis](https://github.com/uh-dept-dashboard/uh-dept-dashboard.github.io/wiki/Requirements-Analysis)
